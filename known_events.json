@@ -26261,5 +26261,16 @@
     "url": "https://www.eventim.de/en/artist/perkele/",
     "image_url": null,
     "added_at": "2026-11-28T00:19:49.152486+00:00"
+  },
+  {
+    "id": "f47303100d1e29aa",
+    "artist": "Tom Gaebel & His Orchestra - A Swinging Christmas 2027",
+    "date": "2027-11-27 20:00:00+01:00",
+    "venue": "Tanzbrunnen Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/tom-gaebel/tom-gaebel-his-orchestra-a-swinging-christmas-2027-4052534/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/0b/14/tom-gaebel---a-swinging-christmas-2027-tickets_558074_4324036_222x222.jpg",
+    "added_at": "2026-11-28T15:59:25.221164+00:00"
   }
 ]
