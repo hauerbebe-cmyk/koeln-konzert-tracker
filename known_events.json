@@ -27647,5 +27647,38 @@
     "url": "https://www.eventim.de/en/eventseries/s-o-s-glow-up-your-power-4304141/",
     "image_url": "https://www.eventim.de/obj/mam/germany/3a/47/s.o.s.---glow-up-your-power-tickets_652490_4864730_222x222.jpg",
     "added_at": "2026-12-03T14:38:14.505457+00:00"
+  },
+  {
+    "id": "b3195f02831272dc",
+    "artist": "Chase Atlantic - DON'T LOOK DOWN TOUR",
+    "date": "2027-04-15 20:00:00+02:00",
+    "venue": "LANXESS arena",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/chase-atlantic/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/chase-atlantic-tickets-2026.jpg",
+    "added_at": "2026-12-03T18:36:24.881681+00:00"
+  },
+  {
+    "id": "399bee74a2a018d6",
+    "artist": "hank x alles wird gut tour 2027",
+    "date": "2027-09-29 20:00:00+02:00",
+    "venue": "ehem. Heliosgelände",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/hank/hank-x-alles-wird-gut-tour-2027-4155480/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/hank-alles-wird-gut-tour-2027-tickets-2026.jpg",
+    "added_at": "2026-12-03T18:36:24.881681+00:00"
+  },
+  {
+    "id": "b50df0574e98e122",
+    "artist": "Klüngelköpp - Santa Extravaganza 2027",
+    "date": "2027-12-07 20:00:00+01:00",
+    "venue": "Kulturkirche Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/kluengelkoepp/kluengelkoepp-santa-extravaganza-2027-4305430/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/6e/a9/kluengelkoepp-tickets_496316_3934044_222x222.jpg",
+    "added_at": "2026-12-03T18:36:24.881681+00:00"
   }
 ]
