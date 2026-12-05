@@ -28340,5 +28340,16 @@
     "url": "https://www.eventim.de/en/artist/cem-adrian/",
     "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2023/cem-adrian-tickets-2023.jpg",
     "added_at": "2026-12-04T23:40:24.467549+00:00"
+  },
+  {
+    "id": "5f760f0f1de7d66b",
+    "artist": "Semino Rossi",
+    "date": "2026-12-06 17:00:00+01:00",
+    "venue": "Maritim Hotel Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/semino-rossi/semino-rossi-1338634/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/d6/e5/semino-rossi-tickets_311744_2611627_222x222.jpg",
+    "added_at": "2026-12-05T16:08:53.502256+00:00"
   }
 ]
