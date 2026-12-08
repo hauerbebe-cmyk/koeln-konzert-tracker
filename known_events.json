@@ -29011,5 +29011,126 @@
     "url": "https://www.eventim.de/en/artist/guildo-horn/guildo-horn-die-orthopaedischen-struempfe-weihnachten-mit-guildo-3391642/",
     "image_url": "https://www.eventim.de/obj/mam/germany/de/73/guildo-horn---die-orthopaedischen-struempfe-tickets_98993_916635_222x222.jpg",
     "added_at": "2026-12-08T01:27:24.971980+00:00"
+  },
+  {
+    "id": "21312793d02028fe",
+    "artist": "Kiefer - Memory Bomb Tour",
+    "date": "2027-03-19T19:00:00Z",
+    "venue": "Cologne",
+    "city": "Cologne",
+    "source": "ticketmaster",
+    "url": "https://www.ticketmaster.de/event/kiefer-memory-bomb-tour-tickets/304260633?language=en-us",
+    "image_url": "https://s1.ticketm.net/dam/a/68a/c9e922cb-5583-494d-9684-ad9e72e3f68a_RETINA_PORTRAIT_16_9.jpg",
+    "added_at": "2026-12-08T19:22:04.510408+00:00"
+  },
+  {
+    "id": "672ab0a59a17d090",
+    "artist": "Silica Gel - Syn.THE.Size: Ballad of You",
+    "date": "2027-03-20T18:00:00Z",
+    "venue": "Cologne",
+    "city": "Cologne",
+    "source": "ticketmaster",
+    "url": "https://www.ticketmaster.de/event/silica-gel-synthesize-ballad-of-you-tickets/1400913270?language=en-us",
+    "image_url": "https://s1.ticketm.net/dam/a/852/39982010-e1d1-4a33-a5ec-92e7a06d4852_RETINA_PORTRAIT_16_9.jpg",
+    "added_at": "2026-12-08T19:22:04.510408+00:00"
+  },
+  {
+    "id": "53c3c4c735ea3c6c",
+    "artist": "Cloe Hubbard - Boy Where You Been Tour",
+    "date": "2027-04-08T17:00:00Z",
+    "venue": "Yard Club",
+    "city": "Cologne",
+    "source": "ticketmaster",
+    "url": "https://www.ticketmaster.de/event/cloe-hubbard-boy-where-you-been-tour-tickets/1871884782?language=en-us",
+    "image_url": "https://s1.ticketm.net/dam/c/677/c58dd0af-cda8-49b2-bdaf-068540c3a677_106541_RETINA_PORTRAIT_16_9.jpg",
+    "added_at": "2026-12-08T19:22:04.510408+00:00"
+  },
+  {
+    "id": "5157bf5e9bc2f06f",
+    "artist": "SOULY - BASSBABY TOUR 2027",
+    "date": "2027-11-24T19:00:00Z",
+    "venue": "Cologne",
+    "city": "Cologne",
+    "source": "ticketmaster",
+    "url": "https://www.ticketmaster.de/event/souly-bassbaby-tour-2027-tickets/1964789380?language=en-us",
+    "image_url": "https://s1.ticketm.net/dam/a/b14/69280a9b-078f-46d4-8882-11eb664bfb14_RETINA_PORTRAIT_16_9.jpg",
+    "added_at": "2026-12-08T19:22:04.510408+00:00"
+  },
+  {
+    "id": "3ac8554d5a33449a",
+    "artist": "ABSOLUTELY",
+    "date": "2027-03-19 19:30:00+01:00",
+    "venue": "artheater Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/absolutely/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/absolutely-tickets-2026.jpg",
+    "added_at": "2026-12-08T19:22:04.510408+00:00"
+  },
+  {
+    "id": "72dd7dedf3c6cb9f",
+    "artist": "Chasing Abbey",
+    "date": "2027-05-08 20:00:00+02:00",
+    "venue": "HELIOS37",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/chasing-abbey/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/chasing-abbey-tickets-122026.jpg",
+    "added_at": "2026-12-08T19:22:04.510408+00:00"
+  },
+  {
+    "id": "091d9b3bf5117073",
+    "artist": "The Corrs",
+    "date": "2027-06-29 19:00:00+02:00",
+    "venue": "Tanzbrunnen Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/the-corrs/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/the-corrs-tickets-2026.jpg",
+    "added_at": "2026-12-08T19:22:04.510408+00:00"
+  },
+  {
+    "id": "5f611d9d851482f1",
+    "artist": "Louis Philippson - MASQUERADE - Tour 2027",
+    "date": "2027-08-16 20:00:00+02:00",
+    "venue": "Kölner Philharmonie",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/louis-philippson/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/louis-philippson-tickets-2026.jpg",
+    "added_at": "2026-12-08T19:22:04.510408+00:00"
+  },
+  {
+    "id": "2152f2d1569791d3",
+    "artist": "Purple Disco Machine - Cosmotropia Live Tour 2027",
+    "date": "2027-10-07 20:00:00+02:00",
+    "venue": "Palladium Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/purple-disco-machine/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/purple-disco-machine-2027-tickets-2026.jpg",
+    "added_at": "2026-12-08T19:22:04.510408+00:00"
+  },
+  {
+    "id": "855e4cfa94bf5eb0",
+    "artist": "STOPPOK - SOLO 2027",
+    "date": "2027-11-26 20:00:00+01:00",
+    "venue": "Kulturkirche Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/stoppok/stoppok-solo-2027-4040530/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/32/cc/stoppok-tickets_655330_4882733_222x222.jpg",
+    "added_at": "2026-12-08T19:22:04.510408+00:00"
+  },
+  {
+    "id": "36bad1572b3fe544",
+    "artist": "Josh Groban - The Man - The Voice - The Concert 2028",
+    "date": "2028-04-01 19:30:00+02:00",
+    "venue": "LANXESS arena",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/josh-groban/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/josh-groban-tickets-2026.jpg",
+    "added_at": "2026-12-08T19:22:04.510408+00:00"
   }
 ]
