@@ -29858,5 +29858,16 @@
     "url": "https://www.eventim.de/en/artist/manntra/manntra-3849231/",
     "image_url": "https://www.eventim.de/obj/mam/germany/af/a5/manntra---wild-hunt-tour---special-guest-tickets_656653_4888421_222x222.jpg",
     "added_at": "2026-12-10T23:48:51.152666+00:00"
+  },
+  {
+    "id": "aaaade8f03b7fc67",
+    "artist": "ABBA Party/Mit-Sing Konzert | PartyMotto",
+    "date": "2026-12-18 20:00:00+01:00",
+    "venue": "Live Music Hall",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/iparty-people/abba-partymit-sing-konzert-partymotto-3674173/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/3d/62/abba---party---konzert---iparty-motto-tickets_536562_4187569_222x222.jpg",
+    "added_at": "2026-12-11T08:18:39.598644+00:00"
   }
 ]
