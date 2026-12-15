@@ -30815,5 +30815,49 @@
     "url": "https://www.eventim.de/en/artist/jimmy-kelly/jimmy-kelly-the-streetorchestra-live-2028-4310152/",
     "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/jimmy-kelly-tickets-2026.jpg",
     "added_at": "2026-12-15T03:17:31.377166+00:00"
+  },
+  {
+    "id": "f3770b2164939dd8",
+    "artist": "Kygo - Germany 2027",
+    "date": "2027-06-05T17:00:00Z",
+    "venue": "Cologne",
+    "city": "Cologne",
+    "source": "ticketmaster",
+    "url": "https://www.ticketmaster.de/event/kygo-germany-2027-tickets/788034829?language=en-us",
+    "image_url": "https://s1.ticketm.net/dam/a/c35/233a0f5b-40c2-4594-978d-239902310c35_RETINA_PORTRAIT_16_9.jpg",
+    "added_at": "2026-12-15T09:37:48.813514+00:00"
+  },
+  {
+    "id": "10734a365d472602",
+    "artist": "Liam St. John - Unearth Tour: Abroad",
+    "date": "2027-05-01 19:00:00+02:00",
+    "venue": "HELIOS37",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/liam-st-john/",
+    "image_url": "https://www.eventim.de/obj/mam2/tour-2814321.jpg",
+    "added_at": "2026-12-15T09:37:48.813514+00:00"
+  },
+  {
+    "id": "34aa2084990aba6c",
+    "artist": "Kirli",
+    "date": "2027-05-14 18:00:00+02:00",
+    "venue": "Blue Shell",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/kirli/",
+    "image_url": null,
+    "added_at": "2026-12-15T09:37:48.813514+00:00"
+  },
+  {
+    "id": "213b24d525be0f73",
+    "artist": "Die Antwoord",
+    "date": "2027-06-01 20:00:00+02:00",
+    "venue": "Palladium Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/die-antwoord/die-antwoord-4310375/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/die-antwoord-tickets-2026.jpg",
+    "added_at": "2026-12-15T09:37:48.813514+00:00"
   }
 ]
