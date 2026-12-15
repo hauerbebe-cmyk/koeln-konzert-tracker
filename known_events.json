@@ -30859,5 +30859,49 @@
     "url": "https://www.eventim.de/en/artist/die-antwoord/die-antwoord-4310375/",
     "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/die-antwoord-tickets-2026.jpg",
     "added_at": "2026-12-15T09:37:48.813514+00:00"
+  },
+  {
+    "id": "f38e3876be957384",
+    "artist": "KYGO - Germany 2027",
+    "date": "2027-05-28 19:00:00+02:00",
+    "venue": "Tanzbrunnen Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/kygo/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/kygo-germany-27-tickets-2026.jpg",
+    "added_at": "2026-12-15T13:07:46.625655+00:00"
+  },
+  {
+    "id": "81e90b12f37d080d",
+    "artist": "Skáld - UK / Europe Tour 2027",
+    "date": "2027-10-12 19:00:00+02:00",
+    "venue": "GLORIA",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/skald/skald-uk-europe-tour-2027-4313824/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/skald-tickets-2026.jpg",
+    "added_at": "2026-12-15T13:07:46.625655+00:00"
+  },
+  {
+    "id": "f15546b247f893e8",
+    "artist": "Mandelkokainschnaps",
+    "date": "2027-10-21 19:00:00+02:00",
+    "venue": "HELIOS37",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/mandelkokainschnaps/mandelkokainschnaps-4054027/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/mandelkokainschnaps-tickets-2026.jpg",
+    "added_at": "2026-12-15T13:07:46.625655+00:00"
+  },
+  {
+    "id": "235fc6d24c52cdcb",
+    "artist": "Fortuna Ehrenfeld - Stillste Nacht",
+    "date": "2027-11-30 20:00:00+01:00",
+    "venue": "Kulturkirche Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/fortuna-ehrenfeld/fortuna-ehrenfeld-stillste-nacht-4313392/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/galery/222x222/1/10-jahre-fortuna-ehrenfeld-0926-tickets-2026-02.jpg",
+    "added_at": "2026-12-15T13:07:46.625655+00:00"
   }
 ]
