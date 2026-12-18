@@ -31563,5 +31563,27 @@
     "url": "https://www.eventim.de/en/eventseries/elton-the-show-tribute-by-elton-and-the-joels-4262696/",
     "image_url": "https://www.eventim.de/obj/mam2/tour-2815256.png",
     "added_at": "2026-12-18T13:41:40.307391+00:00"
+  },
+  {
+    "id": "66565d97a3e5e173",
+    "artist": "The Buzz Lovers",
+    "date": "2027-03-13 23:30:00+01:00",
+    "venue": "Timberjacks Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/eventseries/the-buzz-lovers-4318162/",
+    "image_url": null,
+    "added_at": "2026-12-18T17:28:18.464081+00:00"
+  },
+  {
+    "id": "e5408378fd60572d",
+    "artist": "Gregor Meyle & Band - Unplugged - Ein Winterabend",
+    "date": "2027-10-22 20:00:00+02:00",
+    "venue": "Tanzbrunnen Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/gregor-meyle/gregor-meyle-band-unplugged-ein-winterabend-4275873/",
+    "image_url": "https://www.eventim.de/obj/mam2/event-2812001.png",
+    "added_at": "2026-12-18T17:28:18.464081+00:00"
   }
 ]
