@@ -31585,5 +31585,170 @@
     "url": "https://www.eventim.de/en/artist/gregor-meyle/gregor-meyle-band-unplugged-ein-winterabend-4275873/",
     "image_url": "https://www.eventim.de/obj/mam2/event-2812001.png",
     "added_at": "2026-12-18T17:28:18.464081+00:00"
+  },
+  {
+    "id": "9f808c0554d725cc",
+    "artist": "HÖHNER - Höhner Weihnacht 2026",
+    "date": "2026-12-19 19:30:00+01:00",
+    "venue": "Maritim Hotel Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/hoehner/hoehner-hoehner-weihnacht-2026-4040494/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/13/da/-hoehner---hoehner-weihnacht-2026-tickets_618759_4674865_222x222.jpg",
+    "added_at": "2026-12-19T12:59:25.704344+00:00"
+  },
+  {
+    "id": "2c558d8ca27027bb",
+    "artist": "OXO 86 - Record Release Tour 2026",
+    "date": "2026-12-19 20:00:00+01:00",
+    "venue": "Carlswerk Victoria",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/oxo-86/oxo-86-record-release-tour-2026-3955192/",
+    "image_url": null,
+    "added_at": "2026-12-19T12:59:25.704344+00:00"
+  },
+  {
+    "id": "2563b3b5e40f30c3",
+    "artist": "Erdmöbel - Weihnachtstour 2026",
+    "date": "2026-12-19 20:00:00+01:00",
+    "venue": "GLORIA",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/erdmoebel/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/cf/ee/erdmoebel---weihnachtstour-2026-tickets_394160_3285006_222x222.jpg",
+    "added_at": "2026-12-19T12:59:25.704344+00:00"
+  },
+  {
+    "id": "d3661d00cf5ab0d3",
+    "artist": "New York Gospel Stars",
+    "date": "2026-12-19 20:00:00+01:00",
+    "venue": "GLORIA",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/new-york-gospel-stars/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/new-york-gospel-stars-tickets-2026.jpg",
+    "added_at": "2026-12-19T12:59:25.704344+00:00"
+  },
+  {
+    "id": "cc45354c6bf63d98",
+    "artist": "Drei Haselnüsse für Aschenbrödel - Der Originalfilm mit Live-Orchester",
+    "date": "2026-12-19 16:00:00+01:00",
+    "venue": "Kölner Philharmonie",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/drei-haselnuesse-fuer-aschenbroedel-mit-live-orchester/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/df/c9/drei-haselnuesse-fuer-aschenbroedel---der-originalfilm-mit-live-orchester-tickets_211809_1912216_222x222.jpg",
+    "added_at": "2026-12-19T12:59:25.704344+00:00"
+  },
+  {
+    "id": "9e5b63289037ca24",
+    "artist": "Unheilig & Special Guests - Glaube, Liebe, Monster Tour 2026/27",
+    "date": "2026-12-19 19:15:00+01:00",
+    "venue": "LANXESS arena",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/unheilig/unheilig-special-guests-liebe-glaube-monster-tour-202627-3969389/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2025/unheilig-glaube-liebe-monster-tickets-2025.jpg",
+    "added_at": "2026-12-19T12:59:25.704344+00:00"
+  },
+  {
+    "id": "47f78e9944b73d0f",
+    "artist": "Götz Widmann: 50 Jahre erster Vollrausch!",
+    "date": "2026-12-19 20:00:00+01:00",
+    "venue": "GLORIA",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/goetz-widmann/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/a9/3d/goetz-widmann-tickets_570585_4401534_222x222.jpg",
+    "added_at": "2026-12-19T12:59:25.704344+00:00"
+  },
+  {
+    "id": "f95535f5ab7b90d6",
+    "artist": "Rudelsingen",
+    "date": "2026-12-19 19:00:00+01:00",
+    "venue": "Volksbühne am Rudolfplatz",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/rudelsingen/rudelsingen-1469802/",
+    "image_url": "https://www.eventim.de/obj/mam/eventim.light/89/03/das-1.-duisburger-rudelsingen-tickets_471582_3781033_222x222.jpg",
+    "added_at": "2026-12-19T12:59:25.704344+00:00"
+  },
+  {
+    "id": "4646987c242df945",
+    "artist": "Lennart Schilgen - ... macht nichts! Lieder vom Schleifen und Schleifen lassen",
+    "date": "2027-01-10 19:00:00+01:00",
+    "venue": "Volksbühne am Rudolfplatz",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/lennart-schilgen/lennart-schilgen-macht-nichts-lieder-vom-schleifen-und-schleifen-lassen-4032007/",
+    "image_url": "https://www.eventim.de/obj/mam/eventim.light/84/71/lennart-schilgen---...macht-nichts---tickets_498688_3953330_222x222.jpg",
+    "added_at": "2026-12-19T12:59:25.704344+00:00"
+  },
+  {
+    "id": "533d56144ba394da",
+    "artist": "The 12 Tenors - Legacy Tour",
+    "date": "2026-12-19 19:45:00+01:00",
+    "venue": "Palladium Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/the-12-tenors/the-12-tenors-legacy-tour-4017815/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/the-12-tenors-tickets-2026.jpg",
+    "added_at": "2026-12-19T12:59:25.704344+00:00"
+  },
+  {
+    "id": "ef96d6e72ea820e9",
+    "artist": "Philipp Poisel - Gute Zeiten Tour 2027",
+    "date": "2027-04-19 19:00:00+02:00",
+    "venue": "E-Werk Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/philipp-poisel/philipp-poisel-gute-zeiten-tour-2027-4216872/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/philipp-poisel-gute-zeiten-tour-album-bundle-tickets-2026.jpg",
+    "added_at": "2026-12-19T12:59:25.704344+00:00"
+  },
+  {
+    "id": "1e9d8df1434fb675",
+    "artist": "Strange Kind Of Women - Die einzigen weiblichen Deep Purple Classics",
+    "date": "2027-02-26 20:00:00+01:00",
+    "venue": "Kulturkirche Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/strange-kind-of-women/strange-kind-of-women-die-einzigen-weiblichen-deep-purple-classics-3104046/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/ac/9f/strange-kind-of-women-tickets_397557_3305758_222x222.jpg",
+    "added_at": "2026-12-19T12:59:25.704344+00:00"
+  },
+  {
+    "id": "17bd9950fd802fa8",
+    "artist": "Danger Dan - Keine Angst Tour",
+    "date": "2026-12-19 20:00:00+01:00",
+    "venue": "Tanzbrunnen Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/danger-dan/danger-dan-keine-angst-tour-2912697/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/danger-dan-keine-angst-tour-1906-tickets-2026.jpg",
+    "added_at": "2026-12-19T12:59:25.704344+00:00"
+  },
+  {
+    "id": "2e5ab44024dc26c2",
+    "artist": "Shantel & Bucovina Club Soundsystem",
+    "date": "2027-02-12 20:00:00+01:00",
+    "venue": "GLORIA",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/shantel/shantel-bucovina-club-soundsystem-3458453/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/b3/c7/shantel--tickets_632085_4748634_222x222.jpg",
+    "added_at": "2026-12-19T12:59:25.704344+00:00"
+  },
+  {
+    "id": "56f54a7cdd304b02",
+    "artist": "Guildo Horn & Die Orthopädischen Strümpfe - Weihnachten mit Guildo",
+    "date": "2026-12-19 19:00:00+01:00",
+    "venue": "GLORIA",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/guildo-horn/guildo-horn-die-orthopaedischen-struempfe-weihnachten-mit-guildo-3391642/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/de/73/guildo-horn---die-orthopaedischen-struempfe-tickets_98993_916635_222x222.jpg",
+    "added_at": "2026-12-19T12:59:25.704344+00:00"
   }
 ]
