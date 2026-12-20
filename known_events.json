@@ -31750,5 +31750,192 @@
     "url": "https://www.eventim.de/en/artist/guildo-horn/guildo-horn-die-orthopaedischen-struempfe-weihnachten-mit-guildo-3391642/",
     "image_url": "https://www.eventim.de/obj/mam/germany/de/73/guildo-horn---die-orthopaedischen-struempfe-tickets_98993_916635_222x222.jpg",
     "added_at": "2026-12-19T12:59:25.704344+00:00"
+  },
+  {
+    "id": "49a7e2d5ea05ea41",
+    "artist": "HÖHNER - Höhner Weihnacht 2026",
+    "date": "2026-12-20 16:00:00+01:00",
+    "venue": "Maritim Hotel Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/hoehner/hoehner-hoehner-weihnacht-2026-4040494/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/13/da/-hoehner---hoehner-weihnacht-2026-tickets_618759_4674865_222x222.jpg",
+    "added_at": "2026-12-20T13:05:24.434249+00:00"
+  },
+  {
+    "id": "2164e4e43bead07a",
+    "artist": "Erdmöbel - Weihnachtstour 2026",
+    "date": "2026-12-20 20:00:00+01:00",
+    "venue": "GLORIA",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/erdmoebel/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/cf/ee/erdmoebel---weihnachtstour-2026-tickets_394160_3285006_222x222.jpg",
+    "added_at": "2026-12-20T13:05:24.434249+00:00"
+  },
+  {
+    "id": "d3f3362facb58370",
+    "artist": "New York Gospel Stars",
+    "date": "2026-12-20 18:00:00+01:00",
+    "venue": "GLORIA",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/new-york-gospel-stars/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/new-york-gospel-stars-tickets-2026.jpg",
+    "added_at": "2026-12-20T13:05:24.434249+00:00"
+  },
+  {
+    "id": "7b6f722483db7c13",
+    "artist": "Drei Haselnüsse für Aschenbrödel - Der Originalfilm mit Live-Orchester",
+    "date": "2026-12-20 15:00:00+01:00",
+    "venue": "Kölner Philharmonie",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/drei-haselnuesse-fuer-aschenbroedel-mit-live-orchester/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/df/c9/drei-haselnuesse-fuer-aschenbroedel---der-originalfilm-mit-live-orchester-tickets_211809_1912216_222x222.jpg",
+    "added_at": "2026-12-20T13:05:24.434249+00:00"
+  },
+  {
+    "id": "2ef87de8b608ec50",
+    "artist": "Blok3 - Arena Live Tour 2026/27",
+    "date": "2026-12-28 20:30:00+01:00",
+    "venue": "LANXESS arena",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/blok3/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/blok3-0926-tickets-2026.jpg",
+    "added_at": "2026-12-20T13:05:24.434249+00:00"
+  },
+  {
+    "id": "5c16971e7f7076b4",
+    "artist": "Unheilig & Special Guests - Glaube, Liebe, Monster Tour 2026/27",
+    "date": "2026-12-28 19:15:00+01:00",
+    "venue": "LANXESS arena",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/unheilig/unheilig-special-guests-liebe-glaube-monster-tour-202627-3969389/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2025/unheilig-glaube-liebe-monster-tickets-2025.jpg",
+    "added_at": "2026-12-20T13:05:24.434249+00:00"
+  },
+  {
+    "id": "cbf7b2176a3cc9ad",
+    "artist": "Götz Widmann: 50 Jahre erster Vollrausch!",
+    "date": "2026-12-23 20:00:00+01:00",
+    "venue": "GLORIA",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/goetz-widmann/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/a9/3d/goetz-widmann-tickets_570585_4401534_222x222.jpg",
+    "added_at": "2026-12-20T13:05:24.434249+00:00"
+  },
+  {
+    "id": "9c85f2e9686c25c5",
+    "artist": "DIE FANTASTISCHEN VIER – DER LETZTE BUS – FINAL TOUR 26-28",
+    "date": "2026-12-20 20:00:00+01:00",
+    "venue": "LANXESS arena",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/die-fantastischen-vier/die-fantastischen-vier-der-letzte-bus-final-tour-26-28-3516958/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2025/die-fantastischen-vier-der-letzte-bus-tickets-2025.jpg",
+    "added_at": "2026-12-20T13:05:24.434249+00:00"
+  },
+  {
+    "id": "e77fecb63ac97abd",
+    "artist": "Rudelsingen",
+    "date": "2026-12-23 19:30:00+01:00",
+    "venue": "Volksbühne am Rudolfplatz",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/rudelsingen/rudelsingen-1469802/",
+    "image_url": "https://www.eventim.de/obj/mam/eventim.light/89/03/das-1.-duisburger-rudelsingen-tickets_471582_3781033_222x222.jpg",
+    "added_at": "2026-12-20T13:05:24.434249+00:00"
+  },
+  {
+    "id": "badd750fe9d72301",
+    "artist": "BAROCK – Europe’s greatest tribute to AC/DC",
+    "date": "2027-01-05 20:00:00+01:00",
+    "venue": "Carlswerk Victoria",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/barock/barock-europes-greatest-tribute-to-acdc-305632/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/99/2f/barock---europe-s-greatest-tribute-to-ac-dc-tickets_406204_3358690_222x222.jpg",
+    "added_at": "2026-12-20T13:05:24.434249+00:00"
+  },
+  {
+    "id": "f45149adea6d6beb",
+    "artist": "HGich.T Live - 30 JAHRE TOUR",
+    "date": "2026-12-19 20:00:00+01:00",
+    "venue": "Kulturkirche Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/hgich-t/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/89/6e/hgich.t-live---acid-aftershow-tickets_564280_4358547_222x222.jpg",
+    "added_at": "2026-12-20T13:05:24.434249+00:00"
+  },
+  {
+    "id": "26fcb5071ad19345",
+    "artist": "The 12 Tenors - Legacy Tour",
+    "date": "2026-12-20 19:00:00+01:00",
+    "venue": "Palladium Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/the-12-tenors/the-12-tenors-legacy-tour-4017815/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/the-12-tenors-tickets-2026.jpg",
+    "added_at": "2026-12-20T13:05:24.434249+00:00"
+  },
+  {
+    "id": "d436203f1c820096",
+    "artist": "Semino Rossi",
+    "date": "2026-12-20 15:00:00+01:00",
+    "venue": "Maritim Hotel Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/semino-rossi/semino-rossi-1338634/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/d6/e5/semino-rossi-tickets_311744_2611627_222x222.jpg",
+    "added_at": "2026-12-20T13:05:24.434249+00:00"
+  },
+  {
+    "id": "95a0427c166c5f96",
+    "artist": "Tim Fischer - Chansons",
+    "date": "2026-12-20 19:00:00+01:00",
+    "venue": "GLORIA",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/tim-fischer/",
+    "image_url": "https://www.eventim.de/obj/mam/eventim.light/b4/86/tim-fischer-tickets_487961_3893942_222x222.jpg",
+    "added_at": "2026-12-20T13:05:24.434249+00:00"
+  },
+  {
+    "id": "2bd7b6b9e28a4f99",
+    "artist": "System of a Stu plays System of a Down",
+    "date": "2027-01-23 20:00:00+01:00",
+    "venue": "MTC Cologne - Live Music Club",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/system-of-a-stu/",
+    "image_url": "https://www.eventim.de/obj/mam/eventim.light/3b/36/system-of-a-stu-tickets_378996_3189395_222x222.jpg",
+    "added_at": "2026-12-20T13:05:24.434249+00:00"
+  },
+  {
+    "id": "7d8c5d8f50d5c7a3",
+    "artist": "Danger Dan - Keine Angst Tour",
+    "date": "2026-12-20 20:00:00+01:00",
+    "venue": "Tanzbrunnen Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/danger-dan/danger-dan-keine-angst-tour-2912697/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/danger-dan-keine-angst-tour-1906-tickets-2026.jpg",
+    "added_at": "2026-12-20T13:05:24.434249+00:00"
+  },
+  {
+    "id": "17925630ae4fd439",
+    "artist": "Guildo Horn & Die Orthopädischen Strümpfe - Weihnachten mit Guildo",
+    "date": "2026-12-22 20:00:00+01:00",
+    "venue": "GLORIA",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/guildo-horn/guildo-horn-die-orthopaedischen-struempfe-weihnachten-mit-guildo-3391642/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/de/73/guildo-horn---die-orthopaedischen-struempfe-tickets_98993_916635_222x222.jpg",
+    "added_at": "2026-12-20T13:05:24.434249+00:00"
   }
 ]
