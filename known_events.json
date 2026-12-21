@@ -32102,5 +32102,71 @@
     "url": "https://www.eventim.de/en/artist/peter-wackel/peter-wackels-advent-partyboot-4317587/",
     "image_url": null,
     "added_at": "2026-12-21T16:42:05.326158+00:00"
+  },
+  {
+    "id": "6c0678a5fd2708a0",
+    "artist": "Erdmöbel - Weihnachtstour 2026",
+    "date": "2026-12-22 20:00:00+01:00",
+    "venue": "GLORIA",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/erdmoebel/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/cf/ee/erdmoebel---weihnachtstour-2026-tickets_394160_3285006_222x222.jpg",
+    "added_at": "2026-12-21T23:23:31.566753+00:00"
+  },
+  {
+    "id": "42f0edb878412857",
+    "artist": "New York Gospel Stars",
+    "date": "2026-12-22 20:00:00+01:00",
+    "venue": "GLORIA",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/new-york-gospel-stars/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/new-york-gospel-stars-tickets-2026.jpg",
+    "added_at": "2026-12-21T23:23:31.566753+00:00"
+  },
+  {
+    "id": "d08eb9f0a7dfb841",
+    "artist": "Drei Haselnüsse für Aschenbrödel - Der Originalfilm mit Live-Orchester",
+    "date": "2026-12-22 16:00:00+01:00",
+    "venue": "Kölner Philharmonie",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/drei-haselnuesse-fuer-aschenbroedel-mit-live-orchester/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/df/c9/drei-haselnuesse-fuer-aschenbroedel---der-originalfilm-mit-live-orchester-tickets_211809_1912216_222x222.jpg",
+    "added_at": "2026-12-21T23:23:31.566753+00:00"
+  },
+  {
+    "id": "8c2b0afce022f1dc",
+    "artist": "German Brass",
+    "date": "2026-12-27 18:00:00+01:00",
+    "venue": "Kölner Philharmonie",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/german-brass/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/18/8c/german-brass-tickets_501941_3969056_222x222.jpg",
+    "added_at": "2026-12-21T23:23:31.566753+00:00"
+  },
+  {
+    "id": "a13c179c6e61a94f",
+    "artist": "DIE FANTASTISCHEN VIER – DER LETZTE BUS – FINAL TOUR 26-28",
+    "date": "2026-12-22 20:00:00+01:00",
+    "venue": "LANXESS arena",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/die-fantastischen-vier/die-fantastischen-vier-der-letzte-bus-final-tour-26-28-3516958/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2025/die-fantastischen-vier-der-letzte-bus-tickets-2025.jpg",
+    "added_at": "2026-12-21T23:23:31.566753+00:00"
+  },
+  {
+    "id": "0964ec5a0194cfd3",
+    "artist": "The 12 Tenors - Legacy Tour",
+    "date": "2026-12-22 19:30:00+01:00",
+    "venue": "Palladium Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/the-12-tenors/the-12-tenors-legacy-tour-4017815/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/the-12-tenors-tickets-2026.jpg",
+    "added_at": "2026-12-21T23:23:31.566753+00:00"
   }
 ]
