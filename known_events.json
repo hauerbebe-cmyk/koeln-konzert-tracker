@@ -32388,5 +32388,38 @@
     "url": "https://www.eventim.de/en/artist/liebe-braucht-keine-ferien/",
     "image_url": "https://www.eventim.de/obj/mam/germany/d9/1d/liebe-braucht-keine-ferien-tickets_606884_4607355_222x222.jpg",
     "added_at": "2026-12-26T13:59:41.043256+00:00"
+  },
+  {
+    "id": "bcf9dd0aef9f76d0",
+    "artist": "Drei Haselnüsse für Aschenbrödel - Der Originalfilm mit Live-Orchester",
+    "date": "2026-12-27 11:00:00+01:00",
+    "venue": "Kölner Philharmonie",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/drei-haselnuesse-fuer-aschenbroedel-mit-live-orchester/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/df/c9/drei-haselnuesse-fuer-aschenbroedel---der-originalfilm-mit-live-orchester-tickets_211809_1912216_222x222.jpg",
+    "added_at": "2026-12-27T14:16:43.646964+00:00"
+  },
+  {
+    "id": "6b6c5b3de28d7560",
+    "artist": "Tim Fischer - Chansons",
+    "date": "2026-12-27 19:00:00+01:00",
+    "venue": "GLORIA",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/tim-fischer/",
+    "image_url": "https://www.eventim.de/obj/mam/eventim.light/b4/86/tim-fischer-tickets_487961_3893942_222x222.jpg",
+    "added_at": "2026-12-27T14:16:43.646964+00:00"
+  },
+  {
+    "id": "99cee822b67bc142",
+    "artist": "Liebe braucht keine Ferien – in Concert ",
+    "date": "2027-11-24 19:30:00+01:00",
+    "venue": "Kölner Philharmonie",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/liebe-braucht-keine-ferien/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/d9/1d/liebe-braucht-keine-ferien-tickets_606884_4607355_222x222.jpg",
+    "added_at": "2026-12-27T14:16:43.646964+00:00"
   }
 ]
