@@ -32421,5 +32421,93 @@
     "url": "https://www.eventim.de/en/artist/liebe-braucht-keine-ferien/",
     "image_url": "https://www.eventim.de/obj/mam/germany/d9/1d/liebe-braucht-keine-ferien-tickets_606884_4607355_222x222.jpg",
     "added_at": "2026-12-27T14:16:43.646964+00:00"
+  },
+  {
+    "id": "b7d7d6183df40173",
+    "artist": "The Chambers - Die Virtuosen aus Köln",
+    "date": "2026-12-29 19:30:00+01:00",
+    "venue": "Ev.-luth. Kirche",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/the-chambers/",
+    "image_url": "https://www.eventim.de/obj/mam/eventim.light/a1/4d/-the-chambers----die-virtuosen-aus-koeln--tickets_582186_4473138_222x222.jpg",
+    "added_at": "2026-12-28T17:32:08.411257+00:00"
+  },
+  {
+    "id": "f36bba1b7ebdf108",
+    "artist": "German Brass",
+    "date": "2026-12-29 20:00:00+01:00",
+    "venue": "Kölner Philharmonie",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/german-brass/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/18/8c/german-brass-tickets_501941_3969056_222x222.jpg",
+    "added_at": "2026-12-28T17:32:08.411257+00:00"
+  },
+  {
+    "id": "ab9d50eefa71f737",
+    "artist": "Hammond Organ Grooves & Jam Session - Salon De Jazz",
+    "date": "2027-01-14 20:00:00+01:00",
+    "venue": "Salon De Jazz",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/eventseries/hammond-organ-grooves-jam-session-salon-de-jazz-4092767/",
+    "image_url": "https://www.eventim.de/obj/mam/eventim.light/91/58/hammond-organ-grooves---jam-session-tickets_640229_4804319_222x222.jpg",
+    "added_at": "2026-12-28T17:32:08.411257+00:00"
+  },
+  {
+    "id": "240c678dacf0e657",
+    "artist": "Der Herr der Ringe & Der Hobbit - Das Konzert",
+    "date": "2026-12-30 20:00:00+01:00",
+    "venue": "Palladium Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/der-herr-der-ringe-und-der-hobbit-das-konzert/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/8b/4a/der-herr-der-ringe---der-hobbit-tickets_184858_1663764_222x222.jpg",
+    "added_at": "2026-12-28T17:32:08.411257+00:00"
+  },
+  {
+    "id": "907643fcc4d4e55d",
+    "artist": "The 12 Tenors - Legacy Tour",
+    "date": "2026-12-28 20:00:00+01:00",
+    "venue": "Palladium Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/the-12-tenors/the-12-tenors-legacy-tour-4017815/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/the-12-tenors-tickets-2026.jpg",
+    "added_at": "2026-12-28T17:32:08.411257+00:00"
+  },
+  {
+    "id": "1af5c4b61aa99de0",
+    "artist": "Tim Fischer - Chansons",
+    "date": "2026-12-28 20:00:00+01:00",
+    "venue": "GLORIA",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/tim-fischer/",
+    "image_url": "https://www.eventim.de/obj/mam/eventim.light/b4/86/tim-fischer-tickets_487961_3893942_222x222.jpg",
+    "added_at": "2026-12-28T17:32:08.411257+00:00"
+  },
+  {
+    "id": "dbb4693a3abcaacc",
+    "artist": "Bach in Space",
+    "date": "2026-12-28 19:30:00+01:00",
+    "venue": "Kölner Philharmonie",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/bach-in-space/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/0b/23/bach-in-space-tickets_438872_3560350_222x222.jpg",
+    "added_at": "2026-12-28T17:32:08.411257+00:00"
+  },
+  {
+    "id": "1d20e9e59d2cee73",
+    "artist": "Drei Haselnüsse für Aschenbrödel - Der Originalfilm mit Live-Orchester",
+    "date": "2026-12-28 16:00:00+01:00",
+    "venue": "Kölner Philharmonie",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/drei-haselnuesse-fuer-aschenbroedel-mit-live-orchester/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/df/c9/drei-haselnuesse-fuer-aschenbroedel---der-originalfilm-mit-live-orchester-tickets_211809_1912216_222x222.jpg",
+    "added_at": "2026-12-28T17:32:08.411257+00:00"
   }
 ]
