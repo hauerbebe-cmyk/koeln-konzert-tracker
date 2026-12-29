@@ -32597,5 +32597,60 @@
     "url": "https://www.eventim.de/en/artist/drei-haselnuesse-fuer-aschenbroedel-mit-live-orchester/",
     "image_url": "https://www.eventim.de/obj/mam/germany/df/c9/drei-haselnuesse-fuer-aschenbroedel---der-originalfilm-mit-live-orchester-tickets_211809_1912216_222x222.jpg",
     "added_at": "2026-12-29T00:50:52.758059+00:00"
+  },
+  {
+    "id": "19d40519ef06dc69",
+    "artist": "Nikita Sipiagin Quartet",
+    "date": "2027-01-15 20:00:00+01:00",
+    "venue": "Salon De Jazz",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/eventseries/nikita-sipiagin-quartet-nikita-sipiagin-quartet-4322007/",
+    "image_url": null,
+    "added_at": "2026-12-29T15:39:50.934147+00:00"
+  },
+  {
+    "id": "1e0924e1fe116545",
+    "artist": "Shkurte Gashi & Durim Malaj",
+    "date": "2027-01-23 22:00:00+01:00",
+    "venue": "Electrum Köln GmbH",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/eventseries/shkurte-gashi-durim-malaj-4322437/",
+    "image_url": null,
+    "added_at": "2026-12-29T15:39:50.934147+00:00"
+  },
+  {
+    "id": "0ebfae25fc1dbfc8",
+    "artist": "Queer Schlager Köln – Kevin Neon live",
+    "date": "2027-03-06 20:00:00+01:00",
+    "venue": "Schaafen Salon",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/kevin-neon/queer-schlager-koeln-kevin-neon-live-4322524/",
+    "image_url": null,
+    "added_at": "2026-12-29T15:39:50.934147+00:00"
+  },
+  {
+    "id": "f7815d85b4c340de",
+    "artist": "Heartless Human Harvest & Substation",
+    "date": "2027-04-17 19:30:00+02:00",
+    "venue": "MTC Club",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/heartless-human-harvest/",
+    "image_url": null,
+    "added_at": "2026-12-29T15:39:50.934147+00:00"
+  },
+  {
+    "id": "6736ef50e3d19c70",
+    "artist": "Kruder & Dorfmeister",
+    "date": "2027-07-28 19:30:00+02:00",
+    "venue": "Palladium Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/kruder-dorfmeister/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/2f/37/kruder---dorfmeister-berlin-tickets_654673_4876981_222x222.jpg",
+    "added_at": "2026-12-29T15:39:50.934147+00:00"
   }
 ]
