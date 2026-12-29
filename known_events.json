@@ -32509,5 +32509,93 @@
     "url": "https://www.eventim.de/en/artist/drei-haselnuesse-fuer-aschenbroedel-mit-live-orchester/",
     "image_url": "https://www.eventim.de/obj/mam/germany/df/c9/drei-haselnuesse-fuer-aschenbroedel---der-originalfilm-mit-live-orchester-tickets_211809_1912216_222x222.jpg",
     "added_at": "2026-12-28T17:32:08.411257+00:00"
+  },
+  {
+    "id": "de084b3da29bae55",
+    "artist": "VÖLKERBALL - A Tribute to Rammstein - Engel Tour 2026",
+    "date": "2026-12-29 20:00:00+01:00",
+    "venue": "Palladium Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/voelkerball/voelkerball-a-tribute-to-rammstein-engel-tour-2026-3794061/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/ef/30/voelkerball---a-tribute-to-rammstein---engel-tour-2026-tickets_410833_3396731_222x222.jpg",
+    "added_at": "2026-12-29T00:50:52.758059+00:00"
+  },
+  {
+    "id": "93747f98ee21a436",
+    "artist": "Unheilig & Special Guests - Glaube, Liebe, Monster Tour 2026/27",
+    "date": "2026-12-29 19:15:00+01:00",
+    "venue": "LANXESS arena",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/unheilig/unheilig-special-guests-liebe-glaube-monster-tour-202627-3969389/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2025/unheilig-glaube-liebe-monster-tickets-2025.jpg",
+    "added_at": "2026-12-29T00:50:52.758059+00:00"
+  },
+  {
+    "id": "78f6872ae2951053",
+    "artist": "LaFee - 20 Jahre Virus Tour",
+    "date": "2026-12-29 19:30:00+01:00",
+    "venue": "Carlswerk Victoria",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/lafee/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/lafee-20-jahre-virus-tickets-2026.jpg",
+    "added_at": "2026-12-29T00:50:52.758059+00:00"
+  },
+  {
+    "id": "086a46e17d86168e",
+    "artist": "The 12 Tenors - Legacy Tour",
+    "date": "2026-12-29 20:00:00+01:00",
+    "venue": "Palladium Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/the-12-tenors/the-12-tenors-legacy-tour-4017815/",
+    "image_url": "https://www.eventim.de/obj/media/DE-eventim/teaser/222x222/2026/the-12-tenors-tickets-2026.jpg",
+    "added_at": "2026-12-29T00:50:52.758059+00:00"
+  },
+  {
+    "id": "8a8fdc3882f5992f",
+    "artist": "Boppin' B",
+    "date": "2027-01-09 20:00:00+01:00",
+    "venue": "artheater Köln",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/boppin-b/boppin-b-3057351/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/94/7e/boppin-b--solid-as-a-rock--tickets_558413_4326347_222x222.jpg",
+    "added_at": "2026-12-29T00:50:52.758059+00:00"
+  },
+  {
+    "id": "bded20c30af76a67",
+    "artist": "Tim Fischer - Chansons",
+    "date": "2026-12-29 20:00:00+01:00",
+    "venue": "GLORIA",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/tim-fischer/",
+    "image_url": "https://www.eventim.de/obj/mam/eventim.light/b4/86/tim-fischer-tickets_487961_3893942_222x222.jpg",
+    "added_at": "2026-12-29T00:50:52.758059+00:00"
+  },
+  {
+    "id": "a9b726bd387afc9b",
+    "artist": "Bach in Space",
+    "date": "2026-12-29 19:00:00+01:00",
+    "venue": "Kölner Philharmonie",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/bach-in-space/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/0b/23/bach-in-space-tickets_438872_3560350_222x222.jpg",
+    "added_at": "2026-12-29T00:50:52.758059+00:00"
+  },
+  {
+    "id": "56fd121ff44041ec",
+    "artist": "Drei Haselnüsse für Aschenbrödel - Der Originalfilm mit Live-Orchester",
+    "date": "2026-12-29 19:00:00+01:00",
+    "venue": "Kölner Philharmonie",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/artist/drei-haselnuesse-fuer-aschenbroedel-mit-live-orchester/",
+    "image_url": "https://www.eventim.de/obj/mam/germany/df/c9/drei-haselnuesse-fuer-aschenbroedel---der-originalfilm-mit-live-orchester-tickets_211809_1912216_222x222.jpg",
+    "added_at": "2026-12-29T00:50:52.758059+00:00"
   }
 ]
