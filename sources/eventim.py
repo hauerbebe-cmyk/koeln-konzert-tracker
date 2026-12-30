@@ -5,11 +5,9 @@ JSON-Endpunkte der Eventim-Website und kann sich jederzeit ohne Vorwarnung
 ändern -- prüfe bei Fehlern zuerst, ob sich die pyventim-API geändert hat:
 https://pypi.org/project/pyventim/
 
-Hinweis: product_groups() selbst hat keinen Stadt-Filter (der existiert nur
-pro-Tour bei products(), was bei hunderten Touren zu langsam wäre). Wir nutzen
-daher Eventims eigene Volltextsuche (search_term="Köln"), die wie auf der
-Website selbst auch nach Stadt matcht, und prüfen zusätzlich, wo möglich, die
-verschachtelte Standort-Info als zweite Absicherung.
+Hinweis: Ein Treffer ("product group") ist eine ganze Tour. Deren start_date ist
+der nächste Termin in IRGENDEINER Stadt, also nicht das Köln-Datum! Die echten
+Köln-Termine stehen in product_group.products (maximal die nächsten zwei).
 """
 
 from __future__ import annotations
@@ -19,6 +17,8 @@ import sys
 from .base import Event
 
 TARGET_CITY = "Köln"
+CITY_NAMES = {"köln", "cologne"}
+MAX_PRODUCTS_PER_GROUP = 2  # mehr Termine liefert die Eventim-Suche pro Show nicht
 
 
 def fetch(city: str = TARGET_CITY) -> list[Event]:
@@ -31,34 +31,44 @@ def fetch(city: str = TARGET_CITY) -> list[Event]:
     for product_group in client.product_groups(
         categories=[EventimCategory.CONCERTS],
         search_term=city,
-        page_limit=10,
+        page_limit=30,
+        raise_for_status=True,  # sonst sähe ein Ausfall wie "keine Konzerte" aus
     ):
         total_seen += 1
-        location = _extract_location(product_group)
-        group_city = (location or {}).get("city", "")
-        venue_name = (location or {}).get("name") or group_city or city
+        events.extend(events_from_group(product_group, city))
 
-        events.append(
-            Event(
-                artist=getattr(product_group, "name", "Unbekannter Act"),
-                date=str(getattr(product_group, "start_date", "")),
-                venue=venue_name,
-                city=city,
-                source="eventim",
-                url=getattr(product_group, "link", None),
-                image_url=getattr(product_group, "image_url", None),
-            )
-        )
-
-    print(f"[DEBUG eventim] {total_seen} Treffer für Suchbegriff '{city}'.", file=sys.stderr)
+    print(
+        f"[DEBUG eventim] {total_seen} Shows, {len(events)} Termine in '{city}'.",
+        file=sys.stderr,
+    )
     return events
 
 
-def _extract_location(product_group) -> dict | None:
-    products = getattr(product_group, "products", None) or []
+def events_from_group(product_group, city: str = TARGET_CITY) -> list[Event]:
+    products = product_group.products or []
+    by_day: dict[tuple[str, str], Event] = {}
+
     for product in products:
-        type_attrs = getattr(product, "type_attributes", None) or {}
-        live_ent = type_attrs.get("liveEntertainment") if isinstance(type_attrs, dict) else None
-        if live_ent and "location" in live_ent:
-            return live_ent["location"]
-    return None
+        live = (product.type_attributes or {}).get("liveEntertainment") or {}
+        location = live.get("location") or {}
+        date = live.get("startDate")
+        if not date or (location.get("city") or "").strip().lower() not in CITY_NAMES:
+            continue
+        if product.status == "Cancelled":
+            continue
+
+        event = Event(
+            artist=product_group.name,
+            date=date,
+            venue=location.get("name") or city,
+            city=city,
+            source="eventim",
+            url=product_group.link,
+            image_url=product_group.image_url,
+            group_id=str(product_group.product_group_id),
+            group_full=len(products) >= MAX_PRODUCTS_PER_GROUP,
+        )
+        # VIP-Tickets und Nachmittags-/Abendshow am selben Tag nur einmal zählen.
+        by_day.setdefault((date[:10], event.venue), event)
+
+    return list(by_day.values())

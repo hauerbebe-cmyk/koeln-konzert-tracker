@@ -11,6 +11,7 @@ import html
 import json
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 OUTPUT_PATH = Path(__file__).parent / "index.html"
 
@@ -18,18 +19,22 @@ OUTPUT_PATH = Path(__file__).parent / "index.html"
 RECENTLY_ADDED_WINDOW = timedelta(days=3)
 
 
-def generate(events: list[dict]) -> None:
+def generate(events: list[dict], status: dict | None = None) -> None:
     now = datetime.now(timezone.utc)
+
+    # Vergangene Konzerte nicht anzeigen (Konzerte von heute schon).
+    today = now.astimezone(ZoneInfo("Europe/Berlin")).date().isoformat()
+    events = [e for e in events if e.get("date", "")[:10] >= today]
 
     recent = [
         e for e in events
-        if _added_within(e, now, RECENTLY_ADDED_WINDOW)
+        if _added_within(e, now, RECENTLY_ADDED_WINDOW) and not e.get("moved_up")
     ]
     recent.sort(key=lambda e: e.get("added_at", ""), reverse=True)
 
     all_sorted = sorted(events, key=lambda e: e.get("date", ""))
 
-    html_content = _render(recent, all_sorted, now)
+    html_content = _render(recent, all_sorted, now, status or {})
     OUTPUT_PATH.write_text(html_content, encoding="utf-8")
 
 
@@ -65,14 +70,32 @@ def _event_row(e: dict, highlight: bool = False) -> str:
     )
 
 
-def _render(recent: list[dict], all_events: list[dict], now: datetime) -> str:
+def _status_line(status: dict) -> str:
+    """Ein Hinweis pro Quelle, die gerade nicht liefert. Sonst leer."""
+    lines = []
+    for source, entry in status.items():
+        if entry.get("failures"):
+            last_ok = entry.get("last_ok")
+            since = _local_time(datetime.fromisoformat(last_ok)) if last_ok else "unbekannt"
+            lines.append(
+                f'<div class="problem">⚠️ {html.escape(source.capitalize())} liefert gerade nicht. '
+                f"Letzter erfolgreicher Abruf: {since}</div>"
+            )
+    return "\n".join(lines)
+
+
+def _local_time(dt: datetime) -> str:
+    return dt.astimezone(ZoneInfo("Europe/Berlin")).strftime("%d.%m.%Y %H:%M Uhr")
+
+
+def _render(recent: list[dict], all_events: list[dict], now: datetime, status: dict) -> str:
     recent_rows = "\n".join(_event_row(e, highlight=True) for e in recent) or (
         "<tr><td colspan=\"6\">Keine neuen Konzerte in den letzten Tagen.</td></tr>"
     )
     all_rows = "\n".join(_event_row(e) for e in all_events) or (
         "<tr><td colspan=\"6\">Noch keine Konzerte erfasst.</td></tr>"
     )
-    updated_display = now.strftime("%d.%m.%Y %H:%M UTC")
+    updated_display = _local_time(now)
 
     return f"""<!DOCTYPE html>
 <html lang="de">
@@ -101,6 +124,7 @@ def _render(recent: list[dict], all_events: list[dict], now: datetime) -> str:
   }}
   h1 {{ font-size: 1.4rem; margin: 0 0 0.25rem; }}
   .updated {{ color: var(--muted); font-size: 0.85rem; margin-bottom: 1.5rem; }}
+  .problem {{ color: #f0b429; font-size: 0.9rem; margin-bottom: 1rem; }}
   h2 {{ font-size: 1.1rem; margin: 1.5rem 0 0.75rem; }}
   .card {{
     background: var(--card);
@@ -151,6 +175,7 @@ def _render(recent: list[dict], all_events: list[dict], now: datetime) -> str:
 <body>
   <h1>🎵 Köln Konzert Tracker</h1>
   <div class="updated">Zuletzt aktualisiert: {updated_display}</div>
+  {_status_line(status)}
 
   <h2>Zuletzt hinzugekommen <span class="count">(letzte {RECENTLY_ADDED_WINDOW.days} Tage)</span></h2>
   <div class="card">

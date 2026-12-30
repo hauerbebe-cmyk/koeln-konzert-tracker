@@ -66,7 +66,11 @@ def fetch(city: str = "Cologne") -> list[Event]:
 
 
 def _is_package_event(raw: dict) -> bool:
-    name = raw.get("name", "").lower()
+    return is_package_name(raw.get("name", ""))
+
+
+def is_package_name(name: str) -> bool:
+    name = name.lower()
     return any(keyword in name for keyword in PACKAGE_KEYWORDS)
 
 
