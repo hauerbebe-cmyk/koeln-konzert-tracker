@@ -11,7 +11,7 @@ on:
   workflow_dispatch: {}  # manuelles Triggern über den GitHub-UI-Button
 
 concurrency:
-  group: daily-concert-check
+  group: probe
   cancel-in-progress: false
 
 permissions:
@@ -30,18 +30,6 @@ jobs:
       - name: Install dependencies
         run: |
           pip install -r requirements.txt
-          python -m playwright install --with-deps chromium || true
 
-      - name: Run tracker
-        env:
-          TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-        run: python main.py
-
-      - name: Commit updated known_events.json
-        run: |
-          git config user.name "koeln-konzert-tracker-bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add known_events.json index.html
-          git diff --quiet --cached || git commit -m "Update known events"
-          git push
+      - name: Probe
+        run: python probe.py
