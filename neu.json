@@ -1,0 +1,97 @@
+{
+ "stand": "2026-12-30T09:44:10.618258+00:00",
+ "konzerte": [
+  {
+   "id": "19d40519ef06dc69",
+   "am": "2026-12-29T15:39:50.934147+00:00",
+   "t": "Nikita Sipiagin Quartet",
+   "k": "2027-01-15",
+   "o": "Salon De Jazz"
+  },
+  {
+   "id": "1e0924e1fe116545",
+   "am": "2026-12-29T15:39:50.934147+00:00",
+   "t": "Shkurte Gashi & Durim Malaj",
+   "k": "2027-01-23",
+   "o": "Electrum K\u00f6ln GmbH"
+  },
+  {
+   "id": "0ebfae25fc1dbfc8",
+   "am": "2026-12-29T15:39:50.934147+00:00",
+   "t": "Queer Schlager K\u00f6ln \u2013 Kevin Neon live",
+   "k": "2027-03-06",
+   "o": "Schaafen Salon"
+  },
+  {
+   "id": "f7815d85b4c340de",
+   "am": "2026-12-29T15:39:50.934147+00:00",
+   "t": "Heartless Human Harvest & Substation",
+   "k": "2027-04-17",
+   "o": "MTC Club"
+  },
+  {
+   "id": "bc8cf569286f6734",
+   "am": "2026-12-30T09:12:01.790319+00:00",
+   "t": "FRONTM3N - One For All - Tour 2027/20208",
+   "k": "2027-01-21",
+   "o": "GLORIA"
+  },
+  {
+   "id": "b7184ab2dcaf6bfc",
+   "am": "2026-12-30T09:12:01.790319+00:00",
+   "t": "FRONTM3N - One For All - Tour 2027/20208",
+   "k": "2028-02-02",
+   "o": "GLORIA"
+  },
+  {
+   "id": "4883f4a9e48b28a6",
+   "am": "2026-12-30T09:12:01.790319+00:00",
+   "t": "Madmans Esprit - Album Tour Feb 2027",
+   "k": "2027-02-02",
+   "o": "Club Volta"
+  },
+  {
+   "id": "ad7ec4c1878e73f2",
+   "am": "2026-12-30T09:12:01.790319+00:00",
+   "t": "Palaye Royale - The Amsterdamage World Tour 2027",
+   "k": "2027-04-10",
+   "o": "Palladium K\u00f6ln"
+  },
+  {
+   "id": "e4d551f612f1ad22",
+   "am": "2026-12-30T09:12:01.790319+00:00",
+   "t": "The Cat Empire - Bells of Midnight Album Tour",
+   "k": "2027-04-24",
+   "o": "E-Werk K\u00f6ln"
+  },
+  {
+   "id": "d859b17bc4acc598",
+   "am": "2026-12-30T09:12:01.790319+00:00",
+   "t": "Till Br\u00f6nner & SWR Big Band - AMORE",
+   "k": "2027-05-17",
+   "o": "Tanzbrunnen K\u00f6ln"
+  },
+  {
+   "id": "3df56362bf23d2fd",
+   "am": "2026-12-30T09:12:01.790319+00:00",
+   "t": "CARAMELLA & YDRA - Die gro\u00dfe Liebe im Haus Tour 2027",
+   "k": "2027-05-20",
+   "o": "GLORIA"
+  },
+  {
+   "id": "c4a7b422b1e0da28",
+   "am": "2026-12-30T09:12:01.790319+00:00",
+   "t": "LINA - yours, LINA TOUR 2027",
+   "k": "2027-09-09",
+   "o": "GLORIA"
+  },
+  {
+   "id": "f7b594042d86b53f",
+   "am": "2026-12-30T09:12:01.790319+00:00",
+   "t": "The Human League - Dusk 'Til Dawn Tour 2027",
+   "k": "2027-11-30",
+   "o": "Palladium K\u00f6ln"
+  }
+ ],
+ "probleme": []
+}

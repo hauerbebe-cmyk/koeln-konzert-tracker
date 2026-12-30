@@ -1,5 +1,6 @@
 """Aufruf: python -m pytest"""
 
+import json
 import sys
 from pathlib import Path
 from types import SimpleNamespace as NS
@@ -67,6 +68,7 @@ def test_kompletter_lauf(tmp_path, monkeypatch, capsys):
     import generate_page
     monkeypatch.setattr(main, "KNOWN_EVENTS_PATH", tmp_path / "k.json")
     monkeypatch.setattr(health, "STATUS_PATH", tmp_path / "s.json")
+    monkeypatch.setattr(main.feed, "FEED_PATH", tmp_path / "n.json")
     monkeypatch.setattr(generate_page, "OUTPUT_PATH", tmp_path / "i.html")
     monkeypatch.setenv("DRY_RUN", "1")
     monkeypatch.setenv("NTFY_TOPIC", "t")
@@ -87,3 +89,5 @@ def test_kompletter_lauf(tmp_path, monkeypatch, capsys):
     captured = capsys.readouterr()
     assert captured.out.count("DRY RUN") == 1 and "geheim" not in captured.out + captured.err
     assert "liefert gerade nicht" in (tmp_path / "i.html").read_text()
+    neu = json.loads((tmp_path / "n.json").read_text())
+    assert len(neu["konzerte"]) == 3 and len(neu["probleme"]) == 1

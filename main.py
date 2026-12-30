@@ -15,6 +15,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import feed
 import generate_page
 import health
 from dedupe import find_new_events, split_series_dates
@@ -148,6 +149,7 @@ def main() -> None:
     )
     save_known_events(updated_known)
     health.save(status)
+    feed.write(updated_known, warnings, now)
 
     generate_page.generate(updated_known, status)
     print("index.html aktualisiert.")
