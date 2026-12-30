@@ -1,8 +1,8 @@
 """Köln Konzert Tracker -- Hauptskript.
 
 Fragt alle konfigurierten Quellen ab, ermittelt neue Konzerte gegenüber dem
-letzten Lauf, verschickt Push-Benachrichtigungen und aktualisiert
-known_events.json.
+letzten Lauf und aktualisiert known_events.json, neu.json und die Übersichtsseite.
+Die Pushes verschickt die Dennis-App aus neu.json.
 
 Aufruf: python main.py
 """
@@ -19,7 +19,6 @@ import feed
 import generate_page
 import health
 from dedupe import find_new_events, split_series_dates
-from notify import send_new_event_notifications, send_warning
 from sources import eventim, ticketmaster
 from sources.base import Event
 from sources.venues import gloria_theater, live_music_hall, palladium
@@ -128,15 +127,6 @@ def main() -> None:
     announce = [e for e in announce if e not in migrated]
     print(f"{len(announce)} davon sind neu, {len(silent)} nachgerückt, {len(migrated)} umgestellt.")
 
-    # Fehlgeschlagene Pushes nicht als bekannt speichern -> nächster Lauf versucht es erneut.
-    sent = send_new_event_notifications(announce) if announce else []
-
-    for warning in warnings:
-        try:
-            send_warning(warning)
-        except Exception as exc:  # noqa: BLE001
-            print(f"[WARN] Warnung nicht zugestellt: {exc}", file=sys.stderr)
-
     for e in known_events:
         if e.get("group_id") in full:
             e["group_full"] = full[e["group_id"]]
@@ -145,7 +135,7 @@ def main() -> None:
         known_events
         + [{**e.to_dict(), "added_at": legacy_titles[e.artist.strip().lower()]} for e in migrated]
         + [{**e.to_dict(), "added_at": now, "moved_up": True} for e in silent]
-        + [{**e.to_dict(), "added_at": now} for e in sent]
+        + [{**e.to_dict(), "added_at": now} for e in announce]
     )
     save_known_events(updated_known)
     health.save(status)

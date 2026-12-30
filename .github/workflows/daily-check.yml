@@ -11,7 +11,7 @@ on:
   workflow_dispatch:  # manuelles Triggern über den GitHub-UI-Button
     inputs:
       dry_run:
-        description: "Nur testen: keine Pushes, nichts speichern"
+        description: "Nur testen, nichts speichern"
         type: boolean
         default: false
 
@@ -40,8 +40,6 @@ jobs:
       - name: Run tracker
         env:
           TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
         run: python main.py
 
       - name: Commit updated known_events.json

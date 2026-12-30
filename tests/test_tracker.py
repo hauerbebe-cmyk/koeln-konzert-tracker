@@ -70,16 +70,13 @@ def test_kompletter_lauf(tmp_path, monkeypatch, capsys):
     monkeypatch.setattr(health, "STATUS_PATH", tmp_path / "s.json")
     monkeypatch.setattr(main.feed, "FEED_PATH", tmp_path / "n.json")
     monkeypatch.setattr(generate_page, "OUTPUT_PATH", tmp_path / "i.html")
-    monkeypatch.setenv("DRY_RUN", "1")
-    monkeypatch.setenv("NTFY_TOPIC", "t")
     tm = Event("TM Act", "2099-01-01", "Jaki", "Cologne", "ticketmaster")
     monkeypatch.setattr(main.ticketmaster, "fetch", lambda: [tm])
     monkeypatch.setattr(main.eventim, "fetch", lambda: [ev("2099-02-01"), ev("2099-03-01")])
     main.main()
-    out = capsys.readouterr().out
-    assert "Show – 01.02.2099, 01.03.2099, GLORIA" in out and "TM Act" in out
+    assert "3 davon sind neu" in capsys.readouterr().out
     main.main()
-    assert "DRY RUN" not in capsys.readouterr().out
+    assert "0 davon sind neu" in capsys.readouterr().out
     assert "Alle Konzerte" in (tmp_path / "i.html").read_text()
 
     def boom():
@@ -87,7 +84,7 @@ def test_kompletter_lauf(tmp_path, monkeypatch, capsys):
     monkeypatch.setattr(main.ticketmaster, "fetch", boom)
     main.main(); main.main(); main.main()
     captured = capsys.readouterr()
-    assert captured.out.count("DRY RUN") == 1 and "geheim" not in captured.out + captured.err
+    assert "geheim" not in captured.out + captured.err
     assert "liefert gerade nicht" in (tmp_path / "i.html").read_text()
     neu = json.loads((tmp_path / "n.json").read_text())
     assert len(neu["konzerte"]) == 3 and len(neu["probleme"]) == 1
