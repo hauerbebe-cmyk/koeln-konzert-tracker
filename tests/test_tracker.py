@@ -11,6 +11,7 @@ import health
 import main
 from dedupe import find_new_events, split_series_dates
 from sources.base import Event
+from sources import eventim
 from sources.eventim import events_from_group
 
 
@@ -71,6 +72,8 @@ def test_kompletter_lauf(tmp_path, monkeypatch, capsys):
     monkeypatch.setattr(main.feed, "FEED_PATH", tmp_path / "n.json")
     monkeypatch.setattr(generate_page, "OUTPUT_PATH", tmp_path / "i.html")
     tm = Event("TM Act", "2099-01-01", "Jaki", "Cologne", "ticketmaster")
+    (tmp_path / "s.json").write_text(json.dumps(
+        {"eventim": {"last_ok": None, "count": 0, "failures": 0, "coverage": eventim.COVERAGE}}))
     monkeypatch.setattr(main.ticketmaster, "fetch", lambda: [tm])
     monkeypatch.setattr(main.eventim, "fetch", lambda: [ev("2099-02-01"), ev("2099-03-01")])
     main.main()
@@ -88,3 +91,41 @@ def test_kompletter_lauf(tmp_path, monkeypatch, capsys):
     assert "liefert gerade nicht" in (tmp_path / "i.html").read_text()
     neu = json.loads((tmp_path / "n.json").read_text())
     assert len(neu["konzerte"]) == 3 and len(neu["probleme"]) == 1
+
+
+def test_spaetere_termine_werden_nachgeholt(monkeypatch):
+    monkeypatch.setattr(eventim, "PAUSE", 0)
+    alle = ["2027-01-11", "2027-01-12", "2027-01-13", "2027-02-01", "2027-02-02"]
+
+    def suche(search_term, date_from):
+        rest = [product(d) for d in alle if d >= date_from][:2]
+        return [group(*rest)] if rest else []
+
+    g = group(product(alle[0]), product(alle[0]))  # Ticket und VIP-Paket am selben Tag
+    events = eventim._with_later_dates(g, events_from_group(g), "Köln", suche)
+    assert [e.date for e in events] == alle and not any(e.group_full for e in events)
+
+    def kaputt(**_):
+        raise RuntimeError
+    events = eventim._with_later_dates(g, events_from_group(g), "Köln", kaputt)
+    assert len(events) == 1 and events[0].group_full
+
+
+def test_groessere_abdeckung_wird_still_uebernommen(tmp_path, monkeypatch):
+    import generate_page
+    monkeypatch.setattr(main, "KNOWN_EVENTS_PATH", tmp_path / "k.json")
+    monkeypatch.setattr(health, "STATUS_PATH", tmp_path / "s.json")
+    monkeypatch.setattr(main.feed, "FEED_PATH", tmp_path / "n.json")
+    monkeypatch.setattr(generate_page, "OUTPUT_PATH", tmp_path / "i.html")
+    tm = Event("Show", "2099-02-01", "Cologne", "Cologne", "ticketmaster")
+    (tmp_path / "k.json").write_text(json.dumps([{**tm.to_dict(), "added_at": "2026-01-01T00:00:00+00:00"}]))
+    monkeypatch.setattr(main.ticketmaster, "fetch", lambda: [tm])
+    monkeypatch.setattr(main.eventim, "fetch", lambda: [ev("2099-02-01"), ev("2099-03-01", full=False)])
+    main.main()
+    gemeldet = lambda: [k["k"] for k in json.loads((tmp_path / "n.json").read_text())["konzerte"]]
+    bekannt = json.loads((tmp_path / "k.json").read_text())
+    assert [(e["date"], e["venue"]) for e in bekannt] == [("2099-02-01", "GLORIA"), ("2099-03-01", "GLORIA")]
+    assert gemeldet() == []
+    monkeypatch.setattr(main.eventim, "fetch", lambda: [ev("2099-03-01", full=False), ev("2099-04-01", full=False)])
+    main.main()
+    assert gemeldet() == ["2099-04-01"]
