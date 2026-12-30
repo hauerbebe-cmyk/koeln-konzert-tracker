@@ -18,7 +18,7 @@ from zoneinfo import ZoneInfo
 import feed
 import generate_page
 import health
-from dedupe import find_new_events, split_series_dates
+from dedupe import find_new_events, same_artist, split_series_dates
 from sources import eventim, ticketmaster
 from sources.base import Event
 from sources.venues import gloria_theater, live_music_hall, palladium
@@ -27,6 +27,9 @@ KNOWN_EVENTS_PATH = Path(__file__).parent / "known_events.json"
 
 # So lange bleiben vergangene Konzerte noch im Bestand (auf der Seite nie sichtbar).
 KEEP_PAST = timedelta(days=30)
+
+# Steht bei Ticketmaster als Halle, wenn keine angegeben ist.
+NO_VENUE = ("Cologne", "Köln")
 
 # Neue Venue? Hier eintragen -- Modul muss ein fetch() -> list[Event] haben.
 VENUE_MODULES = [palladium, live_music_hall, gloria_theater]
@@ -85,6 +88,22 @@ def drop_outdated(known_events: list[dict], today: date) -> list[dict]:
     ]
 
 
+def fill_missing_venues(known_events: list[dict], fresh_events: list[Event]) -> None:
+    """Ticketmaster nennt oft keine Halle. Kennt Eventim sie, wird sie nachgetragen."""
+    by_day: dict[str, list[Event]] = {}
+    for e in fresh_events:
+        if e.venue not in NO_VENUE:
+            by_day.setdefault(e.date[:10], []).append(e)
+    for known in known_events:
+        if known["venue"] in NO_VENUE:
+            match = next(
+                (e for e in by_day.get(known["date"][:10], []) if same_artist(e.artist, known["artist"])),
+                None,
+            )
+            if match:
+                known["venue"] = match.venue
+
+
 def split_legacy(known_events: list[dict]) -> tuple[list[dict], dict[str, str]]:
     """Einmalige Umstellung: Eventim-Einträge ohne group_id haben falsche Daten.
 
@@ -123,6 +142,13 @@ def main() -> None:
     new_events = find_new_events(fresh_events, known_events)
     announce, silent = split_series_dates(new_events, known_events)
 
+    # Findet die Suche seit einem Umbau plötzlich viel mehr, ist das nicht alles neu.
+    if any(e.source == "eventim" for e in fresh_events):
+        if status["eventim"].get("coverage", 1) < eventim.COVERAGE:
+            silent += [e for e in announce if e.source == "eventim"]
+            announce = [e for e in announce if e.source != "eventim"]
+        status["eventim"]["coverage"] = eventim.COVERAGE
+
     migrated = [e for e in announce if e.source == "eventim" and e.artist.strip().lower() in legacy_titles]
     announce = [e for e in announce if e not in migrated]
     print(f"{len(announce)} davon sind neu, {len(silent)} nachgerückt, {len(migrated)} umgestellt.")
@@ -130,6 +156,7 @@ def main() -> None:
     for e in known_events:
         if e.get("group_id") in full:
             e["group_full"] = full[e["group_id"]]
+    fill_missing_venues(known_events, fresh_events)
 
     updated_known = (
         known_events

@@ -69,8 +69,8 @@ def find_new_events(fresh_events: list[Event], known_events: list[dict]) -> list
 
 
 def _is_fuzzy_duplicate(event: Event, candidates: list[dict]) -> bool:
-    for candidate in candidates:
-        score = fuzz.token_sort_ratio(event.artist.lower(), candidate["artist"].lower())
-        if score >= FUZZY_ARTIST_THRESHOLD:
-            return True
-    return False
+    return any(same_artist(event.artist, c["artist"]) for c in candidates)
+
+
+def same_artist(a: str, b: str) -> bool:
+    return fuzz.token_sort_ratio(a.lower(), b.lower()) >= FUZZY_ARTIST_THRESHOLD
