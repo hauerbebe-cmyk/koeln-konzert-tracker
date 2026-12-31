@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-31T08:23:23.431483+00:00",
+ "stand": "2026-12-31T15:06:36.647181+00:00",
  "konzerte": [
   {
    "id": "19d40519ef06dc69",
@@ -91,6 +91,20 @@
    "t": "The Human League - Dusk 'Til Dawn Tour 2027",
    "k": "2027-11-30",
    "o": "Palladium K\u00f6ln"
+  },
+  {
+   "id": "f6567f2e24c496bb",
+   "am": "2026-12-31T15:06:36.647181+00:00",
+   "t": "Duppler-Neuman-Nowak-Weiss",
+   "k": "2027-01-16",
+   "o": "Salon De Jazz"
+  },
+  {
+   "id": "686f2ebf5c67264b",
+   "am": "2026-12-31T15:06:36.647181+00:00",
+   "t": "VIBE TRIBE FEST 2027",
+   "k": "2027-05-29",
+   "o": "Odonien - Open Air"
   }
  ],
  "probleme": []

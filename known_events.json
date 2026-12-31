@@ -17489,5 +17489,31 @@
     "group_full": false,
     "added_at": "2026-12-30T21:34:39.793904+00:00",
     "moved_up": true
+  },
+  {
+    "id": "f6567f2e24c496bb",
+    "artist": "Duppler-Neuman-Nowak-Weiss",
+    "date": "2027-01-16T20:00:00+01:00",
+    "venue": "Salon De Jazz",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/eventseries/duppler-neuman-nowak-weiss-4323550/",
+    "image_url": null,
+    "group_id": "4323550",
+    "group_full": false,
+    "added_at": "2026-12-31T15:06:36.647181+00:00"
+  },
+  {
+    "id": "686f2ebf5c67264b",
+    "artist": "VIBE TRIBE FEST 2027",
+    "date": "2027-05-29T14:00:00+02:00",
+    "venue": "Odonien - Open Air",
+    "city": "Köln",
+    "source": "eventim",
+    "url": "https://www.eventim.de/en/eventseries/vibe-tribe-fest-2027-4323486/",
+    "image_url": null,
+    "group_id": "4323486",
+    "group_full": false,
+    "added_at": "2026-12-31T15:06:36.647181+00:00"
   }
 ]
