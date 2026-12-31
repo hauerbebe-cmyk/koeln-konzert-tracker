@@ -1,0 +1,3783 @@
+{
+"stand": "2026-12-31T08:27:30+00:00",
+"saison": 2026,
+"probleme": [],
+"fest": {
+"bl1": [
+15,
+16,
+17,
+18,
+19,
+20,
+21,
+22
+],
+"bl2": [
+17,
+18,
+19,
+20,
+21,
+22
+],
+"bl3": [
+19,
+20,
+21,
+22,
+23,
+24
+]
+},
+"spiele": [
+{
+"id": "bl3-1-2199",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 1,
+"k": "2026-08-08",
+"z": "14:00",
+"h": "Viktoria Köln",
+"g": "Jahn Regensburg",
+"heim": "vik",
+"o": "Sportpark Höhenberg",
+"fest": true,
+"erg": "2:5"
+},
+{
+"id": "bl3-1-529",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 1,
+"k": "2026-08-08",
+"z": "16:30",
+"h": "SG Sonnenhof Großaspach",
+"g": "Fortuna Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "1:0"
+},
+{
+"id": "bl2-1-131",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 1,
+"k": "2026-08-08",
+"z": "20:30",
+"h": "VfL Wolfsburg",
+"g": "1. FC Kaiserslautern",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "0:0"
+},
+{
+"id": "bl3-2-1718",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 2,
+"k": "2026-08-15",
+"z": "14:00",
+"h": "Fortuna Köln",
+"g": "Alemannia Aachen",
+"heim": "for",
+"o": "Südstadion",
+"fest": true,
+"erg": "1:1"
+},
+{
+"id": "bl2-2-76",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 2,
+"k": "2026-08-15",
+"z": "20:30",
+"h": "1. FC Kaiserslautern",
+"g": "Karlsruher SC",
+"heim": "fck",
+"o": "Fritz-Walter-Stadion",
+"fest": true,
+"erg": "0:0"
+},
+{
+"id": "bl3-2-184",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 2,
+"k": "2026-08-16",
+"z": "19:30",
+"h": "VfB Stuttgart II",
+"g": "Viktoria Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "1:3"
+},
+{
+"id": "bl3-3-114",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 3,
+"k": "2026-08-29",
+"z": "14:00",
+"h": "SC Verl",
+"g": "Fortuna Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "1:2"
+},
+{
+"id": "bl1-1-65",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 1,
+"k": "2026-08-29",
+"z": "15:30",
+"h": "1. FC Köln",
+"g": "TSG Hoffenheim",
+"heim": "koe",
+"o": "RheinEnergieStadion",
+"fest": true,
+"erg": "3:2"
+},
+{
+"id": "bl2-3-98",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 3,
+"k": "2026-08-30",
+"z": "13:30",
+"h": "FC St. Pauli",
+"g": "1. FC Kaiserslautern",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "1:2"
+},
+{
+"id": "bl3-3-2199",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 3,
+"k": "2026-08-30",
+"z": "19:30",
+"h": "Viktoria Köln",
+"g": "Preußen Münster",
+"heim": "vik",
+"o": "Sportpark Höhenberg",
+"fest": true,
+"erg": "4:1"
+},
+{
+"id": "bl1-2-16",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 2,
+"k": "2026-09-04",
+"z": "20:30",
+"h": "VfB Stuttgart",
+"g": "1. FC Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "4:1"
+},
+{
+"id": "bl2-4-76",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 4,
+"k": "2026-09-05",
+"z": "13:00",
+"h": "1. FC Kaiserslautern",
+"g": "SV Darmstadt 98",
+"heim": "fck",
+"o": "Fritz-Walter-Stadion",
+"fest": true,
+"erg": "3:0"
+},
+{
+"id": "bl3-4-109",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 4,
+"k": "2026-09-05",
+"z": "16:30",
+"h": "Rot-Weiss Essen",
+"g": "Viktoria Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "1:0"
+},
+{
+"id": "bl3-4-1718",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 4,
+"k": "2026-09-06",
+"z": "19:30",
+"h": "Fortuna Köln",
+"g": "Fortuna Düsseldorf",
+"heim": "for",
+"o": "Südstadion",
+"fest": true,
+"erg": "0:0"
+},
+{
+"id": "bl3-5-2199",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 5,
+"k": "2026-09-11",
+"z": "19:00",
+"h": "Viktoria Köln",
+"g": "Hansa Rostock",
+"heim": "vik",
+"o": "Sportpark Höhenberg",
+"fest": true,
+"erg": "4:0"
+},
+{
+"id": "bl2-5-78",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 5,
+"k": "2026-09-12",
+"z": "13:00",
+"h": "1. FC Magdeburg",
+"g": "1. FC Kaiserslautern",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "3:0"
+},
+{
+"id": "bl1-3-65",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 3,
+"k": "2026-09-12",
+"z": "18:30",
+"h": "1. FC Köln",
+"g": "SV Werder Bremen",
+"heim": "koe",
+"o": "RheinEnergieStadion",
+"fest": true,
+"erg": "1:1"
+},
+{
+"id": "bl3-5-2396",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 5,
+"k": "2026-09-13",
+"z": "19:30",
+"h": "TSG 1899 Hoffenheim II",
+"g": "Fortuna Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "2:2"
+},
+{
+"id": "bl3-6-599",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 6,
+"k": "2026-09-15",
+"z": "19:00",
+"h": "SV Meppen",
+"g": "Viktoria Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "1:3"
+},
+{
+"id": "bl3-6-1718",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 6,
+"k": "2026-09-16",
+"z": "19:00",
+"h": "Fortuna Köln",
+"g": "SV Wehen Wiesbaden",
+"heim": "for",
+"o": "Südstadion",
+"fest": true,
+"erg": "0:2"
+},
+{
+"id": "del-1-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 1,
+"k": "2026-09-18",
+"z": "19:30",
+"h": "Kölner Haie",
+"g": "Grizzlys Wolfsburg",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": "4:8"
+},
+{
+"id": "bl2-6-76",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 6,
+"k": "2026-09-19",
+"z": "13:00",
+"h": "1. FC Kaiserslautern",
+"g": "Eintracht Braunschweig",
+"heim": "fck",
+"o": "Fritz-Walter-Stadion",
+"fest": true,
+"erg": "1:0"
+},
+{
+"id": "bl3-7-2199",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 7,
+"k": "2026-09-19",
+"z": "14:00",
+"h": "Viktoria Köln",
+"g": "FC Ingolstadt 04",
+"heim": "vik",
+"o": "Sportpark Höhenberg",
+"fest": true,
+"erg": "3:0"
+},
+{
+"id": "bl1-4-100",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 4,
+"k": "2026-09-19",
+"z": "15:30",
+"h": "Hamburger SV",
+"g": "1. FC Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "2:1"
+},
+{
+"id": "del-2-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 2,
+"k": "2026-09-20",
+"z": "19:00",
+"h": "Kölner Haie",
+"g": "Löwen Frankfurt",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": "4:3 (n.V.)"
+},
+{
+"id": "bl3-7-126",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 7,
+"k": "2026-09-25",
+"z": "19:00",
+"h": "TSV Havelse",
+"g": "Fortuna Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "1:3"
+},
+{
+"id": "del-3-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 3,
+"k": "2026-09-25",
+"z": "19:30",
+"h": "Kölner Haie",
+"g": "Eisbären Berlin",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": "5:6 (n.P.)"
+},
+{
+"id": "rsk-1",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 1,
+"k": "2026-09-26",
+"z": "18:30",
+"h": "Göttingen",
+"g": "RheinStars Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "80:83"
+},
+{
+"id": "del-4-348",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 4,
+"k": "2026-09-27",
+"z": "16:30",
+"h": "Augsburger Panther",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "4:6"
+},
+{
+"id": "del-5-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 5,
+"k": "2026-10-02",
+"z": "19:30",
+"h": "Kölner Haie",
+"g": "Red Bull München",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": "2:4"
+},
+{
+"id": "rsk-29",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 29,
+"k": "2026-10-02",
+"z": "19:30",
+"h": "Paderborn",
+"g": "RheinStars Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "90:73"
+},
+{
+"id": "rsk-3",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 3,
+"k": "2026-10-04",
+"z": "16:00",
+"h": "ETB Miners",
+"g": "RheinStars Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "85:91"
+},
+{
+"id": "del-6-345",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 6,
+"k": "2026-10-04",
+"z": "16:30",
+"h": "ERC Ingolstadt",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "3:6"
+},
+{
+"id": "bl2-7-199",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 7,
+"k": "2026-10-09",
+"z": "18:30",
+"h": "1. FC Heidenheim 1846",
+"g": "1. FC Kaiserslautern",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "0:0"
+},
+{
+"id": "del-7-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 7,
+"k": "2026-10-09",
+"z": "19:30",
+"h": "Kölner Haie",
+"g": "Schwenninger Wild Wings",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": "1:4"
+},
+{
+"id": "bl3-8-1718",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 8,
+"k": "2026-10-10",
+"z": "14:00",
+"h": "Fortuna Köln",
+"g": "1. FC Saarbrücken",
+"heim": "for",
+"o": "Südstadion",
+"fest": true,
+"erg": "0:0"
+},
+{
+"id": "bl1-5-65",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 5,
+"k": "2026-10-11",
+"z": "15:30",
+"h": "1. FC Köln",
+"g": "Borussia Mönchengladbach",
+"heim": "koe",
+"o": "RheinEnergieStadion",
+"fest": true,
+"erg": "2:1"
+},
+{
+"id": "bl3-8-23",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 8,
+"k": "2026-10-11",
+"z": "16:30",
+"h": "Alemannia Aachen",
+"g": "Viktoria Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "2:5"
+},
+{
+"id": "del-8-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 8,
+"k": "2026-10-11",
+"z": "16:30",
+"h": "Kölner Haie",
+"g": "Nürnberg Ice Tigers",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": "4:2"
+},
+{
+"id": "rsk-4",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 4,
+"k": "2026-10-11",
+"z": "18:00",
+"h": "RheinStars Köln",
+"g": "Eisbären Bremerhaven",
+"heim": "rsk",
+"o": "",
+"fest": true,
+"erg": "83:85"
+},
+{
+"id": "bl3-9-109",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 9,
+"k": "2026-10-13",
+"z": "19:00",
+"h": "Rot-Weiss Essen",
+"g": "Fortuna Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "2:0"
+},
+{
+"id": "bl3-9-2199",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 9,
+"k": "2026-10-14",
+"z": "19:00",
+"h": "Viktoria Köln",
+"g": "SG Sonnenhof Großaspach",
+"heim": "vik",
+"o": "Sportpark Höhenberg",
+"fest": true,
+"erg": "2:2"
+},
+{
+"id": "bl3-10-1718",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 10,
+"k": "2026-10-16",
+"z": "19:00",
+"h": "Fortuna Köln",
+"g": "VfB Stuttgart II",
+"heim": "for",
+"o": "Südstadion",
+"fest": true,
+"erg": "0:1"
+},
+{
+"id": "del-9-347",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 9,
+"k": "2026-10-16",
+"z": "19:30",
+"h": "Iserlohn Roosters",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "4:2"
+},
+{
+"id": "bl1-6-91",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 6,
+"k": "2026-10-16",
+"z": "20:30",
+"h": "Eintracht Frankfurt",
+"g": "1. FC Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "1:0"
+},
+{
+"id": "bl2-8-76",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 8,
+"k": "2026-10-17",
+"z": "13:00",
+"h": "1. FC Kaiserslautern",
+"g": "VfL Bochum",
+"heim": "fck",
+"o": "Fritz-Walter-Stadion",
+"fest": true,
+"erg": "2:0"
+},
+{
+"id": "rsk-5",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 5,
+"k": "2026-10-17",
+"z": "19:00",
+"h": "Gießen 46ers",
+"g": "RheinStars Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "76:78"
+},
+{
+"id": "bl3-10-107",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 10,
+"k": "2026-10-18",
+"z": "16:30",
+"h": "MSV Duisburg",
+"g": "Viktoria Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "1:1"
+},
+{
+"id": "del-10-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 10,
+"k": "2026-10-18",
+"z": "16:30",
+"h": "Kölner Haie",
+"g": "Pinguins Bremerhaven",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": "4:1"
+},
+{
+"id": "del-49-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 49,
+"k": "2026-10-20",
+"z": "19:30",
+"h": "Kölner Haie",
+"g": "Schwenninger Wild Wings",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": "2:3 (n.V.)"
+},
+{
+"id": "del-11-351",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 11,
+"k": "2026-10-23",
+"z": "19:30",
+"h": "Straubing Tigers",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "3:5"
+},
+{
+"id": "bl3-11-2199",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 11,
+"k": "2026-10-24",
+"z": "14:00",
+"h": "Viktoria Köln",
+"g": "SC Verl",
+"heim": "vik",
+"o": "Sportpark Höhenberg",
+"fest": true,
+"erg": "3:1"
+},
+{
+"id": "bl1-7-65",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 7,
+"k": "2026-10-24",
+"z": "15:30",
+"h": "1. FC Köln",
+"g": "FC Schalke 04",
+"heim": "koe",
+"o": "RheinEnergieStadion",
+"fest": true,
+"erg": "0:0"
+},
+{
+"id": "bl2-9-79",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 9,
+"k": "2026-10-24",
+"z": "20:30",
+"h": "1. FC Nürnberg",
+"g": "1. FC Kaiserslautern",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "0:1"
+},
+{
+"id": "bl3-11-188",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 11,
+"k": "2026-10-25",
+"z": "16:30",
+"h": "Preußen Münster",
+"g": "Fortuna Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "1:0"
+},
+{
+"id": "rsk-6",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 6,
+"k": "2026-10-25",
+"z": "17:00",
+"h": "RheinStars Köln",
+"g": "Bayreuth",
+"heim": "rsk",
+"o": "",
+"fest": true,
+"erg": "105:98"
+},
+{
+"id": "del-12-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 12,
+"k": "2026-10-27",
+"z": "19:30",
+"h": "Kölner Haie",
+"g": "Adler Mannheim",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": "5:6 (n.V.)"
+},
+{
+"id": "rsk-14",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 14,
+"k": "2026-10-28",
+"z": "19:30",
+"h": "RheinStars Köln",
+"g": "Nürnberg Falcons",
+"heim": "rsk",
+"o": "",
+"fest": true,
+"erg": "87:112"
+},
+{
+"id": "del-13-6451",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 13,
+"k": "2026-10-30",
+"z": "19:30",
+"h": "Krefeld Pinguine",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "0:4"
+},
+{
+"id": "bl2-10-76",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 10,
+"k": "2026-10-31",
+"z": "13:00",
+"h": "1. FC Kaiserslautern",
+"g": "Hertha BSC",
+"heim": "fck",
+"o": "Fritz-Walter-Stadion",
+"fest": true,
+"erg": "0:3"
+},
+{
+"id": "bl3-12-2396",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 12,
+"k": "2026-10-31",
+"z": "14:00",
+"h": "TSG 1899 Hoffenheim II",
+"g": "Viktoria Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "0:1"
+},
+{
+"id": "bl3-12-1718",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 12,
+"k": "2026-10-31",
+"z": "16:30",
+"h": "Fortuna Köln",
+"g": "Würzburger Kickers",
+"heim": "for",
+"o": "Südstadion",
+"fest": true,
+"erg": "1:2"
+},
+{
+"id": "bl1-8-80",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 8,
+"k": "2026-11-01",
+"z": "15:30",
+"h": "1. FC Union Berlin",
+"g": "1. FC Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "1:1"
+},
+{
+"id": "rsk-7",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 7,
+"k": "2026-11-01",
+"z": "17:00",
+"h": "Orange Academy",
+"g": "RheinStars Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "81:84"
+},
+{
+"id": "del-14-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 14,
+"k": "2026-11-01",
+"z": "19:00",
+"h": "Kölner Haie",
+"g": "Iserlohn Roosters",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": "3:2 (n.P.)"
+},
+{
+"id": "bl3-13-2199",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 13,
+"k": "2026-11-06",
+"z": "19:00",
+"h": "Viktoria Köln",
+"g": "1. FC Saarbrücken",
+"heim": "vik",
+"o": "Sportpark Höhenberg",
+"fest": true,
+"erg": "5:3"
+},
+{
+"id": "bl2-11-36",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 11,
+"k": "2026-11-07",
+"z": "13:00",
+"h": "VfL Osnabrück",
+"g": "1. FC Kaiserslautern",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "0:1"
+},
+{
+"id": "bl3-13-553",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 13,
+"k": "2026-11-07",
+"z": "14:00",
+"h": "SV Waldhof Mannheim",
+"g": "Fortuna Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "2:1"
+},
+{
+"id": "bl1-9-65",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 9,
+"k": "2026-11-08",
+"z": "15:30",
+"h": "1. FC Köln",
+"g": "Bayer 04 Leverkusen",
+"heim": "koe",
+"o": "RheinEnergieStadion",
+"fest": true,
+"erg": "1:2"
+},
+{
+"id": "rsk-8",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 8,
+"k": "2026-11-08",
+"z": "17:00",
+"h": "RheinStars Köln",
+"g": "Artland Dragons",
+"heim": "rsk",
+"o": "",
+"fest": true,
+"erg": "76:97"
+},
+{
+"id": "del-15-2781",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 15,
+"k": "2026-11-13",
+"z": "19:30",
+"h": "Schwenninger Wild Wings",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "2:1"
+},
+{
+"id": "rsk-9",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 9,
+"k": "2026-11-13",
+"z": "20:00",
+"h": "Merlins Crailsheim",
+"g": "RheinStars Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "96:69"
+},
+{
+"id": "del-16-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 16,
+"k": "2026-11-15",
+"z": "16:30",
+"h": "Kölner Haie",
+"g": "Grizzlys Wolfsburg",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": "1:4"
+},
+{
+"id": "rsk-10",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 10,
+"k": "2026-11-16",
+"z": "19:30",
+"h": "RheinStars Köln",
+"g": "Baskets Koblenz",
+"heim": "rsk",
+"o": "",
+"fest": true,
+"erg": "87:63"
+},
+{
+"id": "bl3-14-126",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 14,
+"k": "2026-11-20",
+"z": "19:00",
+"h": "TSV Havelse",
+"g": "Viktoria Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "1:6"
+},
+{
+"id": "del-17-2773",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 17,
+"k": "2026-11-20",
+"z": "19:30",
+"h": "Red Bull München",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "4:3 (n.V.)"
+},
+{
+"id": "rsk-11",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 11,
+"k": "2026-11-20",
+"z": "19:30",
+"h": "SBB Baskets Wolmirstedt",
+"g": "RheinStars Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "95:68"
+},
+{
+"id": "bl1-10-40",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 10,
+"k": "2026-11-20",
+"z": "20:30",
+"h": "FC Bayern München",
+"g": "1. FC Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "1:1"
+},
+{
+"id": "bl3-14-1718",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 14,
+"k": "2026-11-21",
+"z": "14:00",
+"h": "Fortuna Köln",
+"g": "SV Meppen",
+"heim": "for",
+"o": "Südstadion",
+"fest": true,
+"erg": "2:1"
+},
+{
+"id": "bl2-12-76",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 12,
+"k": "2026-11-22",
+"z": "13:30",
+"h": "1. FC Kaiserslautern",
+"g": "Dynamo Dresden",
+"heim": "fck",
+"o": "Fritz-Walter-Stadion",
+"fest": true,
+"erg": "2:2"
+},
+{
+"id": "del-18-338",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 18,
+"k": "2026-11-22",
+"z": "16:30",
+"h": "Adler Mannheim",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "4:2"
+},
+{
+"id": "del-19-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 19,
+"k": "2026-11-24",
+"z": "19:30",
+"h": "Kölner Haie",
+"g": "Nürnberg Ice Tigers",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": "4:3 (n.V.)"
+},
+{
+"id": "del-20-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 20,
+"k": "2026-11-27",
+"z": "19:30",
+"h": "Kölner Haie",
+"g": "Straubing Tigers",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": "3:2 (n.V.)"
+},
+{
+"id": "bl2-13-104",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 13,
+"k": "2026-11-28",
+"z": "13:00",
+"h": "Holstein Kiel",
+"g": "1. FC Kaiserslautern",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "3:0"
+},
+{
+"id": "bl1-11-65",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 11,
+"k": "2026-11-28",
+"z": "15:30",
+"h": "1. FC Köln",
+"g": "SV 07 Elversberg",
+"heim": "koe",
+"o": "RheinEnergieStadion",
+"fest": true,
+"erg": "5:0"
+},
+{
+"id": "bl3-15-2199",
+"v": [
+"for",
+"vik"
+],
+"l": "3. Liga",
+"r": 15,
+"k": "2026-11-29",
+"z": "13:30",
+"h": "Viktoria Köln",
+"g": "Fortuna Köln",
+"heim": "vik",
+"o": "Sportpark Höhenberg",
+"fest": true,
+"erg": "4:1"
+},
+{
+"id": "del-21-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 21,
+"k": "2026-11-29",
+"z": "14:00",
+"h": "Kölner Haie",
+"g": "ERC Ingolstadt",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": "1:4"
+},
+{
+"id": "del-22-5283",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 22,
+"k": "2026-12-04",
+"z": "19:30",
+"h": "Löwen Frankfurt",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "1:4"
+},
+{
+"id": "bl2-14-76",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 14,
+"k": "2026-12-05",
+"z": "13:00",
+"h": "1. FC Kaiserslautern",
+"g": "SpVgg Greuther Fürth",
+"heim": "fck",
+"o": "Fritz-Walter-Stadion",
+"fest": true,
+"erg": "3:2"
+},
+{
+"id": "bl3-16-1718",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 16,
+"k": "2026-12-05",
+"z": "14:00",
+"h": "Fortuna Köln",
+"g": "Hansa Rostock",
+"heim": "for",
+"o": "Südstadion",
+"fest": true,
+"erg": "1:2"
+},
+{
+"id": "bl3-16-398",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 16,
+"k": "2026-12-05",
+"z": "14:00",
+"h": "Würzburger Kickers",
+"g": "Viktoria Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "1:4"
+},
+{
+"id": "bl1-12-95",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 12,
+"k": "2026-12-05",
+"z": "15:30",
+"h": "FC Augsburg",
+"g": "1. FC Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "2:0"
+},
+{
+"id": "rsk-27",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 27,
+"k": "2026-12-05",
+"z": "18:00",
+"h": "Kirchheim Knights",
+"g": "RheinStars Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "87:65"
+},
+{
+"id": "del-23-641",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 23,
+"k": "2026-12-06",
+"z": "16:30",
+"h": "Eisbären Berlin",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "1:4"
+},
+{
+"id": "del-24-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 24,
+"k": "2026-12-08",
+"z": "19:30",
+"h": "Kölner Haie",
+"g": "Krefeld Pinguine",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": "1:4"
+},
+{
+"id": "bl2-15-83",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 15,
+"k": "2026-12-11",
+"z": "18:30",
+"h": "DSC Arminia Bielefeld",
+"g": "1. FC Kaiserslautern",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "2:2"
+},
+{
+"id": "bl3-17-2199",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 17,
+"k": "2026-12-11",
+"z": "19:00",
+"h": "Viktoria Köln",
+"g": "Fortuna Düsseldorf",
+"heim": "vik",
+"o": "Sportpark Höhenberg",
+"fest": true,
+"erg": "1:0"
+},
+{
+"id": "del-25-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 25,
+"k": "2026-12-11",
+"z": "19:30",
+"h": "Kölner Haie",
+"g": "Augsburger Panther",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": "8:3"
+},
+{
+"id": "bl1-13-65",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 13,
+"k": "2026-12-12",
+"z": "15:30",
+"h": "1. FC Köln",
+"g": "RB Leipzig",
+"heim": "koe",
+"o": "RheinEnergieStadion",
+"fest": true,
+"erg": "4:1"
+},
+{
+"id": "rsk-13",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 13,
+"k": "2026-12-12",
+"z": "19:30",
+"h": "Tigers Tübingen",
+"g": "RheinStars Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "86:53"
+},
+{
+"id": "del-26-5041",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 26,
+"k": "2026-12-13",
+"z": "14:00",
+"h": "Pinguins Bremerhaven",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "5:2"
+},
+{
+"id": "bl3-17-171",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 17,
+"k": "2026-12-13",
+"z": "16:30",
+"h": "FC Ingolstadt 04",
+"g": "Fortuna Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "2:0"
+},
+{
+"id": "del-27-345",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 27,
+"k": "2026-12-17",
+"z": "19:30",
+"h": "ERC Ingolstadt",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "6:1"
+},
+{
+"id": "bl3-18-2199",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 18,
+"k": "2026-12-18",
+"z": "19:00",
+"h": "Viktoria Köln",
+"g": "SV Waldhof Mannheim",
+"heim": "vik",
+"o": "Sportpark Höhenberg",
+"fest": true,
+"erg": "1:0"
+},
+{
+"id": "bl3-18-181",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 18,
+"k": "2026-12-19",
+"z": "14:00",
+"h": "Jahn Regensburg",
+"g": "Fortuna Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "1:3"
+},
+{
+"id": "bl1-14-81",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 14,
+"k": "2026-12-19",
+"z": "15:30",
+"h": "1. FSV Mainz 05",
+"g": "1. FC Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "2:2"
+},
+{
+"id": "bl2-16-55",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 16,
+"k": "2026-12-20",
+"z": "13:30",
+"h": "Hannover 96",
+"g": "1. FC Kaiserslautern",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "3:1"
+},
+{
+"id": "del-28-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 28,
+"k": "2026-12-20",
+"z": "14:00",
+"h": "Kölner Haie",
+"g": "Adler Mannheim",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": "2:1 (n.V.)"
+},
+{
+"id": "rsk-15",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 15,
+"k": "2026-12-22",
+"z": "19:00",
+"h": "Academics Heidelberg",
+"g": "RheinStars Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "73:81"
+},
+{
+"id": "del-29-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 29,
+"k": "2026-12-23",
+"z": "19:30",
+"h": "Kölner Haie",
+"g": "Augsburger Panther",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": "1:4"
+},
+{
+"id": "rsk-16",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 16,
+"k": "2026-12-27",
+"z": "17:00",
+"h": "RheinStars Köln",
+"g": "PS Karlsruhe",
+"heim": "rsk",
+"o": "",
+"fest": true,
+"erg": "81:85"
+},
+{
+"id": "del-30-5283",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 30,
+"k": "2026-12-27",
+"z": "19:00",
+"h": "Löwen Frankfurt",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": "3:1"
+},
+{
+"id": "del-31-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 31,
+"k": "2026-12-29",
+"z": "19:30",
+"h": "Kölner Haie",
+"g": "Red Bull München",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": "1:3"
+},
+{
+"id": "del-37-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 37,
+"k": "2026-12-31",
+"z": "13:00",
+"h": "Kölner Haie",
+"g": "Pinguins Bremerhaven",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": ""
+},
+{
+"id": "del-32-347",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 32,
+"k": "2027-01-02",
+"z": "18:00",
+"h": "Iserlohn Roosters",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "rsk-17",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 17,
+"k": "2027-01-02",
+"z": "19:00",
+"h": "AstroStars Bochum",
+"g": "RheinStars Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "del-33-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 33,
+"k": "2027-01-05",
+"z": "19:30",
+"h": "Kölner Haie",
+"g": "Straubing Tigers",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": ""
+},
+{
+"id": "del-34-5450",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 34,
+"k": "2027-01-08",
+"z": "19:30",
+"h": "Nürnberg Ice Tigers",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl1-15-65",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 15,
+"k": "2027-01-09",
+"z": "15:30",
+"h": "1. FC Köln",
+"g": "SC Freiburg",
+"heim": "koe",
+"o": "RheinEnergieStadion",
+"fest": true,
+"erg": ""
+},
+{
+"id": "del-35-5042",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 35,
+"k": "2027-01-10",
+"z": "16:30",
+"h": "Grizzlys Wolfsburg",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "rsk-18",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 18,
+"k": "2027-01-10",
+"z": "17:00",
+"h": "RheinStars Köln",
+"g": "Academics Heidelberg",
+"heim": "rsk",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl1-16-65",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 16,
+"k": "2027-01-12",
+"z": "20:30",
+"h": "1. FC Köln",
+"g": "Borussia Dortmund",
+"heim": "koe",
+"o": "RheinEnergieStadion",
+"fest": true,
+"erg": ""
+},
+{
+"id": "del-36-641",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 36,
+"k": "2027-01-14",
+"z": "19:30",
+"h": "Eisbären Berlin",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "rsk-19",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 19,
+"k": "2027-01-15",
+"z": "19:30",
+"h": "RheinStars Köln",
+"g": "SBB Baskets Wolmirstedt",
+"heim": "rsk",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl1-17-31",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 17,
+"k": "2027-01-16",
+"z": "15:30",
+"h": "SC Paderborn 07",
+"g": "1. FC Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl3-19-1718",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 19,
+"k": "2027-01-16",
+"z": "16:30",
+"h": "Fortuna Köln",
+"g": "MSV Duisburg",
+"heim": "for",
+"o": "Südstadion",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl2-17-76",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 17,
+"k": "2027-01-17",
+"z": "13:30",
+"h": "1. FC Kaiserslautern",
+"g": "Energie Cottbus",
+"heim": "fck",
+"o": "Fritz-Walter-Stadion",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl3-19-174",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 19,
+"k": "2027-01-17",
+"z": "19:30",
+"h": "SV Wehen Wiesbaden",
+"g": "Viktoria Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "del-38-2781",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 38,
+"k": "2027-01-22",
+"z": "19:30",
+"h": "Schwenninger Wild Wings",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl3-20-1718",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 20,
+"k": "2027-01-23",
+"z": "14:00",
+"h": "Fortuna Köln",
+"g": "SG Sonnenhof Großaspach",
+"heim": "for",
+"o": "Südstadion",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl3-20-181",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 20,
+"k": "2027-01-23",
+"z": "14:00",
+"h": "Jahn Regensburg",
+"g": "Viktoria Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "rsk-20",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 20,
+"k": "2027-01-23",
+"z": "19:00",
+"h": "Bayreuth",
+"g": "RheinStars Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl2-18-76",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 18,
+"k": "2027-01-23",
+"z": "20:30",
+"h": "1. FC Kaiserslautern",
+"g": "VfL Wolfsburg",
+"heim": "fck",
+"o": "Fritz-Walter-Stadion",
+"fest": true,
+"erg": ""
+},
+{
+"id": "del-39-6451",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 39,
+"k": "2027-01-24",
+"z": "16:30",
+"h": "Krefeld Pinguine",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl1-18-175",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 18,
+"k": "2027-01-24",
+"z": "19:30",
+"h": "TSG Hoffenheim",
+"g": "1. FC Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "del-40-5042",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 40,
+"k": "2027-01-29",
+"z": "19:30",
+"h": "Grizzlys Wolfsburg",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl3-21-2199",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 21,
+"k": "2027-01-30",
+"z": "14:00",
+"h": "Viktoria Köln",
+"g": "VfB Stuttgart II",
+"heim": "vik",
+"o": "Sportpark Höhenberg",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl3-21-23",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 21,
+"k": "2027-01-30",
+"z": "14:00",
+"h": "Alemannia Aachen",
+"g": "Fortuna Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl2-19-105",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 19,
+"k": "2027-01-31",
+"z": "13:30",
+"h": "Karlsruher SC",
+"g": "1. FC Kaiserslautern",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "rsk-21",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 21,
+"k": "2027-01-31",
+"z": "17:00",
+"h": "RheinStars Köln",
+"g": "ETB Miners",
+"heim": "rsk",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl1-19-65",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 19,
+"k": "2027-01-31",
+"z": "19:30",
+"h": "1. FC Köln",
+"g": "VfB Stuttgart",
+"heim": "koe",
+"o": "RheinEnergieStadion",
+"fest": true,
+"erg": ""
+},
+{
+"id": "del-41-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 41,
+"k": "2027-02-01",
+"z": "19:30",
+"h": "Kölner Haie",
+"g": "Eisbären Berlin",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": ""
+},
+{
+"id": "del-42-351",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 42,
+"k": "2027-02-03",
+"z": "19:30",
+"h": "Straubing Tigers",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl3-22-1718",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 22,
+"k": "2027-02-05",
+"z": "19:00",
+"h": "Fortuna Köln",
+"g": "SC Verl",
+"heim": "for",
+"o": "Südstadion",
+"fest": true,
+"erg": ""
+},
+{
+"id": "del-43-5041",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 43,
+"k": "2027-02-05",
+"z": "19:30",
+"h": "Pinguins Bremerhaven",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl1-20-134",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 20,
+"k": "2027-02-05",
+"z": "20:30",
+"h": "SV Werder Bremen",
+"g": "1. FC Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl2-20-76",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 20,
+"k": "2027-02-06",
+"z": "13:00",
+"h": "1. FC Kaiserslautern",
+"g": "FC St. Pauli",
+"heim": "fck",
+"o": "Fritz-Walter-Stadion",
+"fest": true,
+"erg": ""
+},
+{
+"id": "rsk-22",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 22,
+"k": "2027-02-06",
+"z": "18:30",
+"h": "Eisbären Bremerhaven",
+"g": "RheinStars Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "del-44-348",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 44,
+"k": "2027-02-07",
+"z": "16:30",
+"h": "Augsburger Panther",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl3-22-188",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 22,
+"k": "2027-02-07",
+"z": "19:30",
+"h": "Preußen Münster",
+"g": "Viktoria Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl3-23-185",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 23,
+"k": "2027-02-13",
+"z": "14:00",
+"h": "Fortuna Düsseldorf",
+"g": "Fortuna Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl1-21-65",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 21,
+"k": "2027-02-13",
+"z": "18:30",
+"h": "1. FC Köln",
+"g": "Hamburger SV",
+"heim": "koe",
+"o": "RheinEnergieStadion",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl2-21-118",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 21,
+"k": "2027-02-14",
+"z": "13:30",
+"h": "SV Darmstadt 98",
+"g": "1. FC Kaiserslautern",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl3-23-2199",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 23,
+"k": "2027-02-14",
+"z": "16:30",
+"h": "Viktoria Köln",
+"g": "Rot-Weiss Essen",
+"heim": "vik",
+"o": "Sportpark Höhenberg",
+"fest": true,
+"erg": ""
+},
+{
+"id": "rsk-23",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 23,
+"k": "2027-02-14",
+"z": "17:00",
+"h": "RheinStars Köln",
+"g": "Tigers Tübingen",
+"heim": "rsk",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "del-45-338",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 45,
+"k": "2027-02-17",
+"z": "19:30",
+"h": "Adler Mannheim",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "del-46-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 46,
+"k": "2027-02-19",
+"z": "19:30",
+"h": "Kölner Haie",
+"g": "Iserlohn Roosters",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl3-24-102",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 24,
+"k": "2027-02-20",
+"z": "14:00",
+"h": "Hansa Rostock",
+"g": "Viktoria Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl3-24-1718",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 24,
+"k": "2027-02-20",
+"z": "14:00",
+"h": "Fortuna Köln",
+"g": "TSG 1899 Hoffenheim II",
+"heim": "for",
+"o": "Südstadion",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl2-22-76",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 22,
+"k": "2027-02-21",
+"z": "13:30",
+"h": "1. FC Kaiserslautern",
+"g": "1. FC Magdeburg",
+"heim": "fck",
+"o": "Fritz-Walter-Stadion",
+"fest": true,
+"erg": ""
+},
+{
+"id": "del-47-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 47,
+"k": "2027-02-21",
+"z": "14:00",
+"h": "Kölner Haie",
+"g": "Krefeld Pinguine",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl1-22-87",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 22,
+"k": "2027-02-21",
+"z": "15:30",
+"h": "Borussia Mönchengladbach",
+"g": "1. FC Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "rsk-24",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 24,
+"k": "2027-02-21",
+"z": "17:00",
+"h": "Baskets Koblenz",
+"g": "RheinStars Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "del-48-5450",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 48,
+"k": "2027-02-26",
+"z": "19:30",
+"h": "Nürnberg Ice Tigers",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl3-25-174",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 25,
+"k": "2027-02-27",
+"z": "14:00",
+"h": "SV Wehen Wiesbaden",
+"g": "Fortuna Köln",
+"heim": "",
+"o": "",
+"fest": false,
+"erg": "",
+"ab": "2027-02-26",
+"bis": "2027-02-28"
+},
+{
+"id": "bl3-25-2199",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 25,
+"k": "2027-02-27",
+"z": "14:00",
+"h": "Viktoria Köln",
+"g": "SV Meppen",
+"heim": "vik",
+"o": "Sportpark Höhenberg",
+"fest": false,
+"erg": "",
+"ab": "2027-02-26",
+"bis": "2027-02-28"
+},
+{
+"id": "bl1-23-65",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 23,
+"k": "2027-02-27",
+"z": "15:30",
+"h": "1. FC Köln",
+"g": "Eintracht Frankfurt",
+"heim": "koe",
+"o": "RheinEnergieStadion",
+"fest": false,
+"erg": "",
+"ab": "2027-02-26",
+"bis": "2027-02-28"
+},
+{
+"id": "bl2-23-74",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 23,
+"k": "2027-02-28",
+"z": "13:30",
+"h": "Eintracht Braunschweig",
+"g": "1. FC Kaiserslautern",
+"heim": "",
+"o": "",
+"fest": false,
+"erg": "",
+"ab": "2027-02-26",
+"bis": "2027-02-28"
+},
+{
+"id": "bl1-24-9",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 24,
+"k": "2027-03-02",
+"z": "18:30",
+"h": "FC Schalke 04",
+"g": "1. FC Köln",
+"heim": "",
+"o": "",
+"fest": false,
+"erg": "",
+"ab": "2027-03-02",
+"bis": "2027-03-04"
+},
+{
+"id": "bl2-24-76",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 24,
+"k": "2027-03-02",
+"z": "18:30",
+"h": "1. FC Kaiserslautern",
+"g": "1. FC Heidenheim 1846",
+"heim": "fck",
+"o": "Fritz-Walter-Stadion",
+"fest": false,
+"erg": "",
+"ab": "2027-03-02",
+"bis": "2027-03-04"
+},
+{
+"id": "bl3-26-171",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 26,
+"k": "2027-03-02",
+"z": "19:00",
+"h": "FC Ingolstadt 04",
+"g": "Viktoria Köln",
+"heim": "",
+"o": "",
+"fest": false,
+"erg": "",
+"ab": "2027-03-02",
+"bis": "2027-03-04"
+},
+{
+"id": "bl3-26-1718",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 26,
+"k": "2027-03-02",
+"z": "19:00",
+"h": "Fortuna Köln",
+"g": "TSV Havelse",
+"heim": "for",
+"o": "Südstadion",
+"fest": false,
+"erg": "",
+"ab": "2027-03-02",
+"bis": "2027-03-04"
+},
+{
+"id": "del-50-2773",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 50,
+"k": "2027-03-02",
+"z": "19:30",
+"h": "Red Bull München",
+"g": "Kölner Haie",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "del-51-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 51,
+"k": "2027-03-05",
+"z": "19:30",
+"h": "Kölner Haie",
+"g": "ERC Ingolstadt",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": ""
+},
+{
+"id": "rsk-25",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 25,
+"k": "2027-03-05",
+"z": "19:30",
+"h": "RheinStars Köln",
+"g": "Merlins Crailsheim",
+"heim": "rsk",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl3-27-2199",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 27,
+"k": "2027-03-06",
+"z": "14:00",
+"h": "Viktoria Köln",
+"g": "Alemannia Aachen",
+"heim": "vik",
+"o": "Sportpark Höhenberg",
+"fest": false,
+"erg": "",
+"ab": "2027-03-05",
+"bis": "2027-03-07"
+},
+{
+"id": "bl3-27-417",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 27,
+"k": "2027-03-06",
+"z": "14:00",
+"h": "1. FC Saarbrücken",
+"g": "Fortuna Köln",
+"heim": "",
+"o": "",
+"fest": false,
+"erg": "",
+"ab": "2027-03-05",
+"bis": "2027-03-07"
+},
+{
+"id": "bl1-25-65",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 25,
+"k": "2027-03-06",
+"z": "15:30",
+"h": "1. FC Köln",
+"g": "1. FC Union Berlin",
+"heim": "koe",
+"o": "RheinEnergieStadion",
+"fest": false,
+"erg": "",
+"ab": "2027-03-05",
+"bis": "2027-03-07"
+},
+{
+"id": "bl2-25-129",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 25,
+"k": "2027-03-07",
+"z": "13:30",
+"h": "VfL Bochum",
+"g": "1. FC Kaiserslautern",
+"heim": "",
+"o": "",
+"fest": false,
+"erg": "",
+"ab": "2027-03-05",
+"bis": "2027-03-07"
+},
+{
+"id": "del-52-344",
+"v": [
+"kec"
+],
+"l": "DEL",
+"r": 52,
+"k": "2027-03-07",
+"z": "14:00",
+"h": "Kölner Haie",
+"g": "Löwen Frankfurt",
+"heim": "kec",
+"o": "Lanxess Arena",
+"fest": true,
+"erg": ""
+},
+{
+"id": "rsk-26",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 26,
+"k": "2027-03-07",
+"z": "17:30",
+"h": "PS Karlsruhe",
+"g": "RheinStars Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl3-28-1718",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 28,
+"k": "2027-03-13",
+"z": "14:00",
+"h": "Fortuna Köln",
+"g": "Rot-Weiss Essen",
+"heim": "for",
+"o": "Südstadion",
+"fest": false,
+"erg": "",
+"ab": "2027-03-12",
+"bis": "2027-03-14"
+},
+{
+"id": "bl3-28-529",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 28,
+"k": "2027-03-13",
+"z": "14:00",
+"h": "SG Sonnenhof Großaspach",
+"g": "Viktoria Köln",
+"heim": "",
+"o": "",
+"fest": false,
+"erg": "",
+"ab": "2027-03-12",
+"bis": "2027-03-14"
+},
+{
+"id": "bl1-26-6",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 26,
+"k": "2027-03-13",
+"z": "15:30",
+"h": "Bayer 04 Leverkusen",
+"g": "1. FC Köln",
+"heim": "",
+"o": "",
+"fest": false,
+"erg": "",
+"ab": "2027-03-12",
+"bis": "2027-03-14"
+},
+{
+"id": "bl2-26-76",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 26,
+"k": "2027-03-14",
+"z": "13:30",
+"h": "1. FC Kaiserslautern",
+"g": "1. FC Nürnberg",
+"heim": "fck",
+"o": "Fritz-Walter-Stadion",
+"fest": false,
+"erg": "",
+"ab": "2027-03-12",
+"bis": "2027-03-14"
+},
+{
+"id": "rsk-12",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 12,
+"k": "2027-03-15",
+"z": "19:30",
+"h": "RheinStars Köln",
+"g": "Kirchheim Knights",
+"heim": "rsk",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl3-29-184",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 29,
+"k": "2027-03-16",
+"z": "19:00",
+"h": "VfB Stuttgart II",
+"g": "Fortuna Köln",
+"heim": "",
+"o": "",
+"fest": false,
+"erg": "",
+"ab": "2027-03-16",
+"bis": "2027-03-18"
+},
+{
+"id": "bl3-29-2199",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 29,
+"k": "2027-03-16",
+"z": "19:00",
+"h": "Viktoria Köln",
+"g": "MSV Duisburg",
+"heim": "vik",
+"o": "Sportpark Höhenberg",
+"fest": false,
+"erg": "",
+"ab": "2027-03-16",
+"bis": "2027-03-18"
+},
+{
+"id": "bl3-30-114",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 30,
+"k": "2027-03-20",
+"z": "14:00",
+"h": "SC Verl",
+"g": "Viktoria Köln",
+"heim": "",
+"o": "",
+"fest": false,
+"erg": "",
+"ab": "2027-03-19",
+"bis": "2027-03-21"
+},
+{
+"id": "bl3-30-1718",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 30,
+"k": "2027-03-20",
+"z": "14:00",
+"h": "Fortuna Köln",
+"g": "Preußen Münster",
+"heim": "for",
+"o": "Südstadion",
+"fest": false,
+"erg": "",
+"ab": "2027-03-19",
+"bis": "2027-03-21"
+},
+{
+"id": "bl1-27-65",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 27,
+"k": "2027-03-20",
+"z": "15:30",
+"h": "1. FC Köln",
+"g": "FC Bayern München",
+"heim": "koe",
+"o": "RheinEnergieStadion",
+"fest": false,
+"erg": "",
+"ab": "2027-03-19",
+"bis": "2027-03-21"
+},
+{
+"id": "bl2-27-54",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 27,
+"k": "2027-03-21",
+"z": "13:30",
+"h": "Hertha BSC",
+"g": "1. FC Kaiserslautern",
+"heim": "",
+"o": "",
+"fest": false,
+"erg": "",
+"ab": "2027-03-19",
+"bis": "2027-03-21"
+},
+{
+"id": "rsk-2",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 2,
+"k": "2027-03-29",
+"z": "18:00",
+"h": "RheinStars Köln",
+"g": "Paderborn",
+"heim": "rsk",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl3-31-2199",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 31,
+"k": "2027-04-03",
+"z": "14:00",
+"h": "Viktoria Köln",
+"g": "TSG 1899 Hoffenheim II",
+"heim": "vik",
+"o": "Sportpark Höhenberg",
+"fest": false,
+"erg": "",
+"ab": "2027-04-02",
+"bis": "2027-04-04"
+},
+{
+"id": "bl3-31-398",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 31,
+"k": "2027-04-03",
+"z": "14:00",
+"h": "Würzburger Kickers",
+"g": "Fortuna Köln",
+"heim": "",
+"o": "",
+"fest": false,
+"erg": "",
+"ab": "2027-04-02",
+"bis": "2027-04-04"
+},
+{
+"id": "bl1-28-198",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 28,
+"k": "2027-04-03",
+"z": "15:30",
+"h": "SV 07 Elversberg",
+"g": "1. FC Köln",
+"heim": "",
+"o": "",
+"fest": false,
+"erg": "",
+"ab": "2027-04-02",
+"bis": "2027-04-04"
+},
+{
+"id": "bl2-28-76",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 28,
+"k": "2027-04-04",
+"z": "13:30",
+"h": "1. FC Kaiserslautern",
+"g": "VfL Osnabrück",
+"heim": "fck",
+"o": "Fritz-Walter-Stadion",
+"fest": false,
+"erg": "",
+"ab": "2027-04-02",
+"bis": "2027-04-04"
+},
+{
+"id": "rsk-30",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 30,
+"k": "2027-04-04",
+"z": "17:00",
+"h": "RheinStars Köln",
+"g": "AstroStars Bochum",
+"heim": "rsk",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl3-32-1718",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 32,
+"k": "2027-04-10",
+"z": "14:00",
+"h": "Fortuna Köln",
+"g": "SV Waldhof Mannheim",
+"heim": "for",
+"o": "Südstadion",
+"fest": false,
+"erg": "",
+"ab": "2027-04-09",
+"bis": "2027-04-11"
+},
+{
+"id": "bl3-32-417",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 32,
+"k": "2027-04-10",
+"z": "14:00",
+"h": "1. FC Saarbrücken",
+"g": "Viktoria Köln",
+"heim": "",
+"o": "",
+"fest": false,
+"erg": "",
+"ab": "2027-04-09",
+"bis": "2027-04-11"
+},
+{
+"id": "bl1-29-65",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 29,
+"k": "2027-04-10",
+"z": "15:30",
+"h": "1. FC Köln",
+"g": "FC Augsburg",
+"heim": "koe",
+"o": "RheinEnergieStadion",
+"fest": false,
+"erg": "",
+"ab": "2027-04-09",
+"bis": "2027-04-11"
+},
+{
+"id": "bl2-29-177",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 29,
+"k": "2027-04-11",
+"z": "13:30",
+"h": "Dynamo Dresden",
+"g": "1. FC Kaiserslautern",
+"heim": "",
+"o": "",
+"fest": false,
+"erg": "",
+"ab": "2027-04-09",
+"bis": "2027-04-11"
+},
+{
+"id": "rsk-31",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 31,
+"k": "2027-04-11",
+"z": "15:30",
+"h": "Nürnberg Falcons",
+"g": "RheinStars Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "rsk-28",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 28,
+"k": "2027-04-14",
+"z": "19:30",
+"h": "RheinStars Köln",
+"g": "Orange Academy",
+"heim": "rsk",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl3-33-2199",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 33,
+"k": "2027-04-17",
+"z": "14:00",
+"h": "Viktoria Köln",
+"g": "TSV Havelse",
+"heim": "vik",
+"o": "Sportpark Höhenberg",
+"fest": false,
+"erg": "",
+"ab": "2027-04-16",
+"bis": "2027-04-18"
+},
+{
+"id": "bl3-33-599",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 33,
+"k": "2027-04-17",
+"z": "14:00",
+"h": "SV Meppen",
+"g": "Fortuna Köln",
+"heim": "",
+"o": "",
+"fest": false,
+"erg": "",
+"ab": "2027-04-16",
+"bis": "2027-04-18"
+},
+{
+"id": "bl1-30-1635",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 30,
+"k": "2027-04-17",
+"z": "15:30",
+"h": "RB Leipzig",
+"g": "1. FC Köln",
+"heim": "",
+"o": "",
+"fest": false,
+"erg": "",
+"ab": "2027-04-16",
+"bis": "2027-04-18"
+},
+{
+"id": "bl2-30-76",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 30,
+"k": "2027-04-18",
+"z": "13:30",
+"h": "1. FC Kaiserslautern",
+"g": "Holstein Kiel",
+"heim": "fck",
+"o": "Fritz-Walter-Stadion",
+"fest": false,
+"erg": "",
+"ab": "2027-04-16",
+"bis": "2027-04-18"
+},
+{
+"id": "rsk-32",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 32,
+"k": "2027-04-18",
+"z": "17:00",
+"h": "RheinStars Köln",
+"g": "Gießen 46ers",
+"heim": "rsk",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl3-34-1718",
+"v": [
+"for",
+"vik"
+],
+"l": "3. Liga",
+"r": 34,
+"k": "2027-04-24",
+"z": "14:00",
+"h": "Fortuna Köln",
+"g": "Viktoria Köln",
+"heim": "for",
+"o": "Südstadion",
+"fest": false,
+"erg": "",
+"ab": "2027-04-23",
+"bis": "2027-04-25"
+},
+{
+"id": "bl1-31-65",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 31,
+"k": "2027-04-24",
+"z": "15:30",
+"h": "1. FC Köln",
+"g": "1. FSV Mainz 05",
+"heim": "koe",
+"o": "RheinEnergieStadion",
+"fest": false,
+"erg": "",
+"ab": "2027-04-23",
+"bis": "2027-04-25"
+},
+{
+"id": "bl2-31-115",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 31,
+"k": "2027-04-25",
+"z": "13:30",
+"h": "SpVgg Greuther Fürth",
+"g": "1. FC Kaiserslautern",
+"heim": "",
+"o": "",
+"fest": false,
+"erg": "",
+"ab": "2027-04-23",
+"bis": "2027-04-25"
+},
+{
+"id": "rsk-33",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 33,
+"k": "2027-04-25",
+"z": "17:00",
+"h": "Artland Dragons",
+"g": "RheinStars Köln",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl3-35-102",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 35,
+"k": "2027-04-27",
+"z": "19:00",
+"h": "Hansa Rostock",
+"g": "Fortuna Köln",
+"heim": "",
+"o": "",
+"fest": false,
+"erg": "",
+"ab": "2027-04-27",
+"bis": "2027-04-29"
+},
+{
+"id": "bl3-35-2199",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 35,
+"k": "2027-04-27",
+"z": "19:00",
+"h": "Viktoria Köln",
+"g": "Würzburger Kickers",
+"heim": "vik",
+"o": "Sportpark Höhenberg",
+"fest": false,
+"erg": "",
+"ab": "2027-04-27",
+"bis": "2027-04-29"
+},
+{
+"id": "rsk-34",
+"v": [
+"rsk"
+],
+"l": "ProA",
+"r": 34,
+"k": "2027-05-01",
+"z": "19:30",
+"h": "RheinStars Köln",
+"g": "Göttingen",
+"heim": "rsk",
+"o": "",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl3-36-1718",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 36,
+"k": "2027-05-08",
+"z": "14:00",
+"h": "Fortuna Köln",
+"g": "FC Ingolstadt 04",
+"heim": "for",
+"o": "Südstadion",
+"fest": false,
+"erg": "",
+"ab": "2027-05-07",
+"bis": "2027-05-09"
+},
+{
+"id": "bl3-36-185",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 36,
+"k": "2027-05-08",
+"z": "14:00",
+"h": "Fortuna Düsseldorf",
+"g": "Viktoria Köln",
+"heim": "",
+"o": "",
+"fest": false,
+"erg": "",
+"ab": "2027-05-07",
+"bis": "2027-05-09"
+},
+{
+"id": "bl1-32-112",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 32,
+"k": "2027-05-08",
+"z": "15:30",
+"h": "SC Freiburg",
+"g": "1. FC Köln",
+"heim": "",
+"o": "",
+"fest": false,
+"erg": "",
+"ab": "2027-05-07",
+"bis": "2027-05-09"
+},
+{
+"id": "bl2-32-76",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 32,
+"k": "2027-05-09",
+"z": "13:30",
+"h": "1. FC Kaiserslautern",
+"g": "DSC Arminia Bielefeld",
+"heim": "fck",
+"o": "Fritz-Walter-Stadion",
+"fest": false,
+"erg": "",
+"ab": "2027-05-07",
+"bis": "2027-05-09"
+},
+{
+"id": "bl3-37-1718",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 37,
+"k": "2027-05-15",
+"z": "14:00",
+"h": "Fortuna Köln",
+"g": "Jahn Regensburg",
+"heim": "for",
+"o": "Südstadion",
+"fest": false,
+"erg": "",
+"ab": "2027-05-14",
+"bis": "2027-05-16"
+},
+{
+"id": "bl3-37-553",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 37,
+"k": "2027-05-15",
+"z": "14:00",
+"h": "SV Waldhof Mannheim",
+"g": "Viktoria Köln",
+"heim": "",
+"o": "",
+"fest": false,
+"erg": "",
+"ab": "2027-05-14",
+"bis": "2027-05-16"
+},
+{
+"id": "bl1-33-7",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 33,
+"k": "2027-05-15",
+"z": "15:30",
+"h": "Borussia Dortmund",
+"g": "1. FC Köln",
+"heim": "",
+"o": "",
+"fest": false,
+"erg": "",
+"ab": "2027-05-14",
+"bis": "2027-05-16"
+},
+{
+"id": "bl2-33-76",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 33,
+"k": "2027-05-16",
+"z": "13:30",
+"h": "1. FC Kaiserslautern",
+"g": "Hannover 96",
+"heim": "fck",
+"o": "Fritz-Walter-Stadion",
+"fest": false,
+"erg": "",
+"ab": "2027-05-14",
+"bis": "2027-05-16"
+},
+{
+"id": "bl3-38-107",
+"v": [
+"for"
+],
+"l": "3. Liga",
+"r": 38,
+"k": "2027-05-22",
+"z": "14:00",
+"h": "MSV Duisburg",
+"g": "Fortuna Köln",
+"heim": "",
+"o": "",
+"fest": false,
+"erg": "",
+"ab": "2027-05-21",
+"bis": "2027-05-23"
+},
+{
+"id": "bl3-38-2199",
+"v": [
+"vik"
+],
+"l": "3. Liga",
+"r": 38,
+"k": "2027-05-22",
+"z": "14:00",
+"h": "Viktoria Köln",
+"g": "SV Wehen Wiesbaden",
+"heim": "vik",
+"o": "Sportpark Höhenberg",
+"fest": false,
+"erg": "",
+"ab": "2027-05-21",
+"bis": "2027-05-23"
+},
+{
+"id": "bl1-34-65",
+"v": [
+"koe"
+],
+"l": "Bundesliga",
+"r": 34,
+"k": "2027-05-22",
+"z": "15:30",
+"h": "1. FC Köln",
+"g": "SC Paderborn 07",
+"heim": "koe",
+"o": "RheinEnergieStadion",
+"fest": true,
+"erg": ""
+},
+{
+"id": "bl2-34-93",
+"v": [
+"fck"
+],
+"l": "2. Bundesliga",
+"r": 34,
+"k": "2027-05-23",
+"z": "15:30",
+"h": "Energie Cottbus",
+"g": "1. FC Kaiserslautern",
+"heim": "",
+"o": "",
+"fest": true,
+"erg": ""
+}
+]
+}
