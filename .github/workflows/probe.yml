@@ -1,0 +1,17 @@
+name: Probe Spielpläne
+on:
+  push:
+    branches: [spielplan]
+permissions:
+  contents: read
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: pip install -q requests beautifulsoup4
+      - run: |
+          echo "== Start"; time python -u spiele.py; echo "== zwei"; time python -u spiele.py; echo "== Datei"; python -c "import json;d=json.load(open('spiele.json'));print(json.dumps(d,ensure_ascii=False))"
