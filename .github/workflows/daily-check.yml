@@ -42,11 +42,16 @@ jobs:
           TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
         run: python main.py
 
+      - name: Spielpläne holen
+        continue-on-error: true
+        run: python spiele.py
+
       - name: Commit updated known_events.json
         if: ${{ !inputs.dry_run }}
         run: |
           git config user.name "koeln-konzert-tracker-bot"
           git config user.email "actions@users.noreply.github.com"
           git add known_events.json index.html status.json neu.json
+          if [ -f spiele.json ]; then git add spiele.json; fi
           git diff --quiet --cached || git commit -m "Update known events"
           git push
