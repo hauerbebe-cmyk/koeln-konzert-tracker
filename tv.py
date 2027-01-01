@@ -77,8 +77,8 @@ SPORT = [(k, re.compile(m, re.I)) for k, m in SPORT]
 # nur für Liebhaber, in der App eingeklappt
 NISCHE = re.compile(r"\bncaa\b|\bslb\b|racing season|national league|muay thai|rajadamnern|college|scottish|saudi|a-league|cyclo|x2o|superprestige|supercars|mlb network|goliath|highlights?\b|whip-?around|redzone.*cam|pre-?show|countdown|vorlauf|u1[5-9]\b|womens? |women's|primeira|premiership|ekstraklasa|national rugby|nll\b|all goals|analyse|lacrosse|padel|pickleball|goal rush|shl\b", re.I)
 KURZ = {"PL": "Premier League", "EFL": "Championship", "BL": "Bundesliga", "2. BL": "2. Bundesliga", "F1": "Formel 1", "F2": "Formel 2", "F3": "Formel 3", "WSL": "Women's Super League"}
-# läuft zwar in der DAZN-App, steckt aber nicht im normalen Abo (NHL.TV, NFL Game Pass, BasketballTV, Rally TV, ELF; die NBA hat in Deutschland Sky und Prime)
-EXTRAPASS = re.compile(r"\bnhl\b|\bnfl\b|game pass|\bnba\b|\bslb\b|super league basketball|\bfiba\b|\bacb\b|liga endesa|betclic|basketball champions league|basketball super league|rally ?tv|\bwrc\b|european league of football|(?-i:\bELF\b)", re.I)
+# läuft zwar in der DAZN-App, steckt aber nicht im normalen Abo (NHL.TV, NFL Game Pass, College-Sport, BasketballTV, Rally TV, ELF; die NBA hat in Deutschland Sky und Prime)
+EXTRAPASS = re.compile(r"\bnhl\b|\bnfl\b|\bncaa\b|college (gameday|football|basketball)|game pass|\bnba\b|\bslb\b|super league basketball|\bfiba\b|\bacb\b|liga endesa|betclic|basketball champions league|basketball super league|rally ?tv|\bwrc\b|european league of football|(?-i:\bELF\b)", re.I)
 MUELL = re.compile(r"kein programm|sendepause|winter sports on eurosport|programmübersicht|test(event|bild)", re.I)
 
 
