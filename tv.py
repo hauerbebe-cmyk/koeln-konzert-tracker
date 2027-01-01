@@ -4,6 +4,7 @@ Quellen, je Lauf einmal und mit Pausen:
   Senderprogramm  offener Programmfeed von MagentaTV (Free-TV, Sky Sport, Eurosport, Sportdigital), mit Live-Kennzeichen
   MagentaSport    die Programmseite magentasport.de/programm
   DAZN            die Senderseite auf tvheute.at
+  Prime Video     siehe prime.py
 
 Gespeichert werden nur Fakten: Zeit, Sportart, Wettbewerb, Begegnung, Sender. Fällt eine Quelle aus,
 bleiben ihre Einträge vom letzten Lauf stehen und sie taucht unter "probleme" auf.
@@ -280,7 +281,7 @@ def gleich(a: dict, b: dict) -> bool:
 
 
 def buendeln(l: list[dict]) -> list[dict]:
-    rang = lambda x: 4 if x["c"][0][0] == "DAZN" else {"frei": 0, "wow": 1, "magenta": 2, "dazn": 3}[x["c"][0][1]]  # wessen Zeit und Titel gelten
+    rang = lambda x: 4 if x["c"][0][0] == "DAZN" else {"frei": 0, "wow": 1, "magenta": 2, "dazn": 3, "prime": 3.5}[x["c"][0][1]]  # wessen Zeit und Titel gelten
     out: list[dict] = []
     for x in sorted(l, key=lambda x: (rang(x), x["ts"])):
         y = next((y for y in out if gleich(x, y)), None)
@@ -303,7 +304,10 @@ def buendeln(l: list[dict]) -> list[dict]:
 
 def main() -> int:
     heute = datetime.now(BERLIN).replace(hour=0, minute=0, second=0, microsecond=0)
+    import prime
+
     alt = json.loads(ZIEL.read_text("utf-8")) if ZIEL.exists() else {}
+    alt_von = lambda passt: [{**{k: v for k, v in x.items() if k not in ("id", "n")}, "c": c} for x in alt.get("sport", []) if (c := [q for q in x["c"] if passt(q[0])])]
     roh, probleme = [], []
     for name, f in (("Senderprogramm", programm), ("MagentaSport", magenta), ("DAZN", dazn)):
         try:
@@ -312,15 +316,17 @@ def main() -> int:
         except Exception as e:  # eine kaputte Quelle darf die anderen nicht mitreißen
             print(f"{name}: FEHLER {e!r}", file=sys.stderr)
             probleme.append(name)
-            von = {"MagentaSport", "DAZN"}
-            teil = [{**{k: v for k, v in x.items() if k not in ("id", "n")}, "c": c} for x in alt.get("sport", [])
-                    if (c := [q for q in x["c"] if (q[0] == name if name in von else q[0] not in von)])]
+            von = {"MagentaSport", "DAZN", "Prime Video"}
+            teil = alt_von(lambda q: q == name if name in von else q not in von)
         if name == "DAZN":
             teil = [x for x in teil if not extrapass(x)]
             print(f"DAZN ohne Extra-Pässe: {len(teil)}")
         roh.append((name, teil))
     if len(probleme) == 3:
         return 1
+    teil = prime.prime(heute, alt_von(lambda q: q == "Prime Video"), probleme)
+    print(f"Prime Video: {len(teil)}")
+    roh.append(("Prime Video", teil))
     l = buendeln([json.loads(json.dumps(x)) for _, t in roh for x in t if x["ts"] >= heute.timestamp()])
     for i, x in enumerate(l):
         x["id"] = re.sub(r"[^a-z0-9]+", "-", "-".join(sorted(worte(x["t"]))))[:48] + "-" + x["k"][5:]

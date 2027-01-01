@@ -50,3 +50,32 @@ def test_extrapass():
     assert f("National League", "ZSC Lions - SC Bern", "eishockey")
     assert not f("National League", "York City - Halifax", "fussball")
     assert not f("Serie A", "Inter - Elversberg", "fussball") and not f("NCAA", "Iowa - Texas", "football") and not f("Darts WM", "Finale", "darts")
+
+
+import prime  # noqa: E402
+
+H = datetime(2027, 1, 1, tzinfo=tv.BERLIN)
+CL = "<ul><li><p>8. September 2026, 21:00 Uhr: Borussia Dortmund - FC Villarreal 3:2</p></li><li>19. Januar 2027, 21:00 Uhr: <a>Aston Villa - Borussia Dortmund</a></li><li>09.12.2026</li></ul>"
+
+
+def test_prime_listen():
+    assert [(x["k"], x["z"], x["t"]) for x in prime.champions_league(CL)] == [("2026-09-08", "21:00", "Borussia Dortmund - FC Villarreal"), ("2027-01-19", "21:00", "Aston Villa - Borussia Dortmund")]
+
+
+def test_prime_fest():
+    f = {x["t"] + x["k"]: x for x in prime.fest()}
+    assert f["Toronto Raptors - Minnesota Timberwolves2027-01-08"]["z"] == "01:30"
+    assert f["San Antonio Spurs - New Orleans Pelicans2027-01-14"]["z"] == "20:00"
+    assert f["New Orleans Pelicans - San Antonio Spurs2027-01-17"]["z"] == "16:30"
+    assert f["Detroit Pistons - San Antonio Spurs2027-03-27"]["z"] == "20:00"  # dort schon Sommerzeit, hier noch nicht
+    for k, z in (("Atlanta Hawks - San Antonio Spurs2027-01-10", "21:00"), ("San Antonio Spurs - Denver Nuggets2027-02-28", "19:00"), ("New York Knicks - Boston Celtics2027-03-14", "17:00"), ("Houston Rockets - Los Angeles Lakers2027-03-28", "21:00"), ("Philadelphia 76ers - Atlanta Hawks2027-04-04", "19:00")):
+        assert f[k]["z"] == z
+
+
+def test_prime_ausfall(monkeypatch):
+    def kaputt(*a, **k):
+        raise ValueError("weg")
+    monkeypatch.setattr(tv, "netz", kaputt)
+    p = []
+    l = prime.prime(H, [x for x in prime.champions_league(CL)], p)
+    assert p == ["Prime Video"] and len(l) == 2
