@@ -10,4 +10,4 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q requests && python probe2.py
+      - run: pip install -q requests beautifulsoup4 && python probe2.py
