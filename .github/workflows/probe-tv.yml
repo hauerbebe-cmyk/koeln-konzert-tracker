@@ -2,12 +2,16 @@ name: Probe Sport im TV
 on:
   push:
     branches: [sport-tv]
+    paths: ["tv.py", ".github/workflows/probe-tv.yml"]
 permissions:
-  contents: read
+  contents: write
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q requests beautifulsoup4 && python probe2.py
+      - run: pip install -q requests beautifulsoup4 && python tv.py && ls -la tv.json
+      - run: |
+          git config user.name "koeln-konzert-tracker-bot"; git config user.email "actions@users.noreply.github.com"
+          git add tv.json && git commit -qm "Probelauf" && git push -q
