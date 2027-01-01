@@ -47,9 +47,10 @@ def test_sportart():
 def test_extrapass():
     f = lambda w, t, s: tv.extrapass({"w": w, "t": t, "s": s})
     assert f("NHL", "Boston Bruins - Buffalo Sabres", "eishockey") and f("NFL", "RedZone", "football") and f("SLB", "London Lions - Sheffield Sharks", "basketball")
+    assert f("NCAA", "Iowa - Texas", "football")
     assert f("National League", "ZSC Lions - SC Bern", "eishockey")
     assert not f("National League", "York City - Halifax", "fussball")
-    assert not f("Serie A", "Inter - Elversberg", "fussball") and not f("NCAA", "Iowa - Texas", "football") and not f("Darts WM", "Finale", "darts")
+    assert not f("Serie A", "Inter - Elversberg", "fussball") and not f("Darts WM", "Finale", "darts")
 
 
 import prime  # noqa: E402
