@@ -4,6 +4,7 @@ Quellen, je Lauf einmal und mit Pausen:
   Senderprogramm  offener Programmfeed von MagentaTV (Free-TV, Sky Sport, Eurosport, Sportdigital), mit Live-Kennzeichen
   MagentaSport    die Programmseite magentasport.de/programm
   DAZN            die Senderseite auf tvheute.at
+  Prime Video     siehe prime.py
 
 Gespeichert werden nur Fakten: Zeit, Sportart, Wettbewerb, Begegnung, Sender. Fällt eine Quelle aus,
 bleiben ihre Einträge vom letzten Lauf stehen und sie taucht unter "probleme" auf.
@@ -76,6 +77,8 @@ SPORT = [(k, re.compile(m, re.I)) for k, m in SPORT]
 # nur für Liebhaber, in der App eingeklappt
 NISCHE = re.compile(r"\bncaa\b|\bslb\b|racing season|national league|muay thai|rajadamnern|college|scottish|saudi|a-league|cyclo|x2o|superprestige|supercars|mlb network|goliath|highlights?\b|whip-?around|redzone.*cam|pre-?show|countdown|vorlauf|u1[5-9]\b|womens? |women's|primeira|premiership|ekstraklasa|national rugby|nll\b|all goals|analyse|lacrosse|padel|pickleball|goal rush|shl\b", re.I)
 KURZ = {"PL": "Premier League", "EFL": "Championship", "BL": "Bundesliga", "2. BL": "2. Bundesliga", "F1": "Formel 1", "F2": "Formel 2", "F3": "Formel 3", "WSL": "Women's Super League"}
+# läuft zwar in der DAZN-App, steckt aber nicht im normalen Abo (NHL.TV, NFL Game Pass, BasketballTV, Rally TV, ELF; die NBA hat in Deutschland Sky und Prime)
+EXTRAPASS = re.compile(r"\bnhl\b|\bnfl\b|game pass|\bnba\b|\bslb\b|super league basketball|\bfiba\b|\bacb\b|liga endesa|betclic|basketball champions league|basketball super league|rally ?tv|\bwrc\b|european league of football|(?-i:\bELF\b)", re.I)
 MUELL = re.compile(r"kein programm|sendepause|winter sports on eurosport|programmübersicht|test(event|bild)", re.I)
 
 
@@ -230,6 +233,12 @@ def dazn(heute: datetime) -> list[dict]:
     return out
 
 
+def extrapass(x: dict) -> bool:
+    """Braucht bei DAZN einen eigenen Pass? Die Schweizer National League nur im Eishockey, im Fußball heißt so auch Englands 5. Liga"""
+    t = f'{x["w"]} {x["t"]}'
+    return bool(EXTRAPASS.search(t)) or (x["s"] == "eishockey" and "national league" in t.lower())
+
+
 # ---- Gleiche Übertragung auf mehreren Sendern zusammenfassen
 LEER = {"fc", "sc", "sv", "ac", "as", "ssc", "cf", "cd", "ca", "ud", "afc", "us", "ss", "tsv", "vfb", "vfl", "tsg", "fsv", "rb", "bc", "club", "de", "1", "04", "05", "96", "1899", "bsc", "calcio", "city", "united", "real", "sporting", "olympique", "stade", "the"}
 
@@ -272,7 +281,7 @@ def gleich(a: dict, b: dict) -> bool:
 
 
 def buendeln(l: list[dict]) -> list[dict]:
-    rang = lambda x: 4 if x["c"][0][0] == "DAZN" else {"frei": 0, "wow": 1, "magenta": 2, "dazn": 3}[x["c"][0][1]]  # wessen Zeit und Titel gelten
+    rang = lambda x: 4 if x["c"][0][0] == "DAZN" else {"frei": 0, "wow": 1, "magenta": 2, "dazn": 3, "prime": 3.5}[x["c"][0][1]]  # wessen Zeit und Titel gelten
     out: list[dict] = []
     for x in sorted(l, key=lambda x: (rang(x), x["ts"])):
         y = next((y for y in out if gleich(x, y)), None)
@@ -295,7 +304,10 @@ def buendeln(l: list[dict]) -> list[dict]:
 
 def main() -> int:
     heute = datetime.now(BERLIN).replace(hour=0, minute=0, second=0, microsecond=0)
+    import prime
+
     alt = json.loads(ZIEL.read_text("utf-8")) if ZIEL.exists() else {}
+    alt_von = lambda passt: [{**{k: v for k, v in x.items() if k not in ("id", "n")}, "c": c} for x in alt.get("sport", []) if (c := [q for q in x["c"] if passt(q[0])])]
     roh, probleme = [], []
     for name, f in (("Senderprogramm", programm), ("MagentaSport", magenta), ("DAZN", dazn)):
         try:
@@ -304,12 +316,17 @@ def main() -> int:
         except Exception as e:  # eine kaputte Quelle darf die anderen nicht mitreißen
             print(f"{name}: FEHLER {e!r}", file=sys.stderr)
             probleme.append(name)
-            von = {"MagentaSport", "DAZN"}
-            teil = [{**{k: v for k, v in x.items() if k not in ("id", "n")}, "c": c} for x in alt.get("sport", [])
-                    if (c := [q for q in x["c"] if (q[0] == name if name in von else q[0] not in von)])]
+            von = {"MagentaSport", "DAZN", "Prime Video"}
+            teil = alt_von(lambda q: q == name if name in von else q not in von)
+        if name == "DAZN":
+            teil = [x for x in teil if not extrapass(x)]
+            print(f"DAZN ohne Extra-Pässe: {len(teil)}")
         roh.append((name, teil))
     if len(probleme) == 3:
         return 1
+    teil = prime.prime(heute, alt_von(lambda q: q == "Prime Video"), probleme)
+    print(f"Prime Video: {len(teil)}")
+    roh.append(("Prime Video", teil))
     l = buendeln([json.loads(json.dumps(x)) for _, t in roh for x in t if x["ts"] >= heute.timestamp()])
     for i, x in enumerate(l):
         x["id"] = re.sub(r"[^a-z0-9]+", "-", "-".join(sorted(worte(x["t"]))))[:48] + "-" + x["k"][5:]
