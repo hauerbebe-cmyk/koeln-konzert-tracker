@@ -240,10 +240,19 @@ def aehnlich(a: set[str], b: set[str]) -> bool:
     return bool(a & b) or any(x[:5] == y[:5] for x in a for y in b if len(x) > 4 and len(y) > 4)
 
 
+def dauer(x: dict) -> int:
+    (h, m), (g, n) = (map(int, x[q].split(":")) for q in ("z", "e"))
+    return ((g * 60 + n - h * 60 - m) % 1440) * 60
+
+
 def gleich(a: dict, b: dict) -> bool:
     if a["s"] != b["s"] and "sonst" not in (a["s"], b["s"]):
         return False
     d = abs(a["ts"] - b["ts"])
+    if d > 75 * 60 and a["e"] and b["e"]:  # der Hauptsender steigt oft später ein: solange es sich überschneidet, ist es dieselbe Übertragung
+        frueh, spaet = sorted((a, b), key=lambda q: q["ts"])
+        if spaet["ts"] - frueh["ts"] < dauer(frueh) - 15 * 60:
+            d = 0
     if a["t"].lower() == b["t"].lower() and a["w"].lower() == b["w"].lower():
         return d <= 75 * 60
     p, q = paar(a["t"]), paar(b["t"])
