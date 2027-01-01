@@ -207,8 +207,9 @@ def dazn(heute: datetime) -> list[dict]:
             u, sp = tr.select_one(".end-col .duration-wrapper") or tr.select_one(".duration-wrapper"), tr.select_one(".title-col")
             if not u or not sp or not u.get("data-start"):
                 continue
-            w, t = sauber((sp.select_one("strong") or sp).get_text(" ")), sauber(sp.select_one(".description").get_text(" ") if sp.select_one(".description") else "")
-            art = sauber(tr.select_one(".station-col .type").get_text(" ") if tr.select_one(".station-col .type") else "")
+            teil = lambda q: sauber(e.get_text(" ")) if (e := tr.select_one(q)) else ""
+            w, t, unten = teil(".info__title") or teil(".title-col strong"), teil(".info__subtitle"), teil(".title-col .sub")
+            art = sauber(unten[: -len(t)] if t and unten.endswith(t) else unten)  # davor steht die Sportart in Großbuchstaben
             if MUELL.search(f"{w} {t}"):
                 continue
             w = sauber(re.sub(r"\s*(20)?\d\d/(20)?\d\d(\s*v\d)?|\s*20\d\d(\s*v\d)?$", "", w))
