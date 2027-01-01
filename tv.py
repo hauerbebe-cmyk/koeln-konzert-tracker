@@ -53,7 +53,7 @@ SENDER = {
 # Reihenfolge zählt: das erste Muster, das passt, gewinnt
 SPORT = [
     ("football", r"\bnfl\b|ncaa.*football|american football|\belf\b|super bowl|\bcfp\b|\bbowl\b|week 1\d"),
-    ("eishockey", r"\bnhl\b|eishockey|\bdel2?\b|penny del|iihf|\bshl\b|\bkhl\b|champions hockey league|ice hockey"),
+    ("eishockey", r"\bnhl\b|eishockey|(?-i:\bDEL2?\b)|penny del|iihf|\bshl\b|\bkhl\b|champions hockey league|ice hockey"),
     ("handball", r"handball|\behf\b|\bhbl\b"),
     ("basketball", r"basketball|\bnba\b|\bwnba\b|\bbbl\b|euroleague|eurocup|\bfiba\b|\bslb\b|\bncaa\b|\bacb\b|korbj"),
     ("darts", r"darts|\bpdc\b"),
@@ -197,6 +197,8 @@ def magenta(heute: datetime) -> list[dict]:
             continue
         ende = datetime.fromtimestamp(int(m["scheduled_end"]["utc_timestamp"]), timezone.utc) if m.get("scheduled_end") else None
         w, t = sauber(m.get("description_bold")), sauber(m.get("name") or m.get("title"))
+        if re.fullmatch(r"TBD\s*[-–]\s*TBD", t):
+            t = sauber(m.get("description_regular")) or "Teams stehen noch nicht fest"
         if t and not MUELL.search(t):
             out.append(eintrag(start, ende, sportart(m.get("sport") or "", w, t), w, t, "MagentaSport", "magenta"))
     if not roh:

@@ -40,3 +40,5 @@ def test_sportart():
     assert tv.sportart("NCAA Iowa - Texas - CFP Quarter Final") == "football"
     assert tv.sportart("FIS Skispringen Weltcup") == "wintersport"
     assert tv.sportart("Alsco Handball Bundesliga Frauen") == "handball"
+    assert tv.sportart("Copa del Rey Rayo Majadahonda - Atlético de Madrid", "FUßBALL") == "fussball"
+    assert tv.sportart("PENNY DEL") == "eishockey"
