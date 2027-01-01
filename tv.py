@@ -52,7 +52,7 @@ SENDER = {
 
 # Reihenfolge zählt: das erste Muster, das passt, gewinnt
 SPORT = [
-    ("football", r"\bnfl\b|ncaa.*football|american football|\belf\b|super bowl|cfp |\bbowl\b"),
+    ("football", r"\bnfl\b|ncaa.*football|american football|\belf\b|super bowl|\bcfp\b|\bbowl\b|week 1\d"),
     ("eishockey", r"\bnhl\b|eishockey|\bdel2?\b|penny del|iihf|\bshl\b|\bkhl\b|champions hockey league|ice hockey"),
     ("handball", r"handball|\behf\b|\bhbl\b"),
     ("basketball", r"basketball|\bnba\b|\bwnba\b|\bbbl\b|euroleague|eurocup|\bfiba\b|\bslb\b|\bncaa\b|\bacb\b|korbj"),
@@ -60,10 +60,10 @@ SPORT = [
     ("snooker", r"snooker|billard|\bpool\b"),
     ("tennis", r"tennis|\batp\b|\bwta\b|united cup|davis cup|billie jean|wimbledon|roland garros|australian open|laver cup|\bus open\b(?!.*golf)"),
     ("golf", r"golf|\bpga\b|\blpga\b|ryder cup|dp world tour|the masters"),
-    ("wintersport", r"ski ?springen|skilanglauf|ski alpin|alpiner? ski|biathlon|vierschanzen|nordische kombination|rodeln|\bbob\b|skeleton|eisschnelllauf|eiskunstlauf|snowboard|ski ?cross|freestyle|skiflug|curling|winter ?sport|langlauf|\bfis\b|tour de ski|ski-weltcup|riesenslalom|\bslalom\b"),
+    ("wintersport", r"ski ?springen|skilanglauf|ski alpin|alpiner? ski|biathlon|vierschanzen|nordische kombination|rodeln|\bbob\b|skeleton|eisschnelllauf|eiskunstlauf|snowboard|ski ?cross|ski ?freestyle|freestyle ?ski|skiflug|curling|winter ?sport|langlauf|\bfis\b|tour de ski|ski-weltcup|riesenslalom|\bslalom\b"),
     ("motorsport", r"formel|\bf[123]\b|motogp|moto[23]|motorrad|superbike|nascar|\bdtm\b|rallye?|\bwrc\b|indycar|\bwec\b|supercars|motorsport|\bgt\b|dakar|speedway"),
     ("radsport", r"radsport|cyclo-?cross|tour de|\bgiro\b|vuelta|radrennen|paris-roubaix|\buci\b|x2o|superprestige|bahnrad"),
-    ("kampfsport", r"boxen|boxing|\bufc\b|\bmma\b|fight|kickbox|muay thai|kampfsport|wrestling|\bwwe\b|\baew\b|\btna\b|judo|ringen|smackdown"),
+    ("kampfsport", r"boxen|boxing|\bufc\b|\bmma\b|fight|kickbox|muay thai|kampfsport|wrestling|lucha|\bwwe\b|\baew\b|\btna\b|judo|ringen|smackdown"),
     ("volleyball", r"volleyball|\bcev\b"),
     ("hockey", r"hockey"),
     ("baseball", r"baseball|\bmlb\b"),
@@ -74,7 +74,7 @@ SPORT = [
 ]
 SPORT = [(k, re.compile(m, re.I)) for k, m in SPORT]
 # nur für Liebhaber, in der App eingeklappt
-NISCHE = re.compile(r"\bncaa\b|\bslb\b|racing season|national league|muay thai|rajadamnern|college|scottish|saudi|a-league|cyclo|x2o|superprestige|supercars|mlb network|goliath|highlights?\b|whip-?around|redzone.*cam|pre-?show|countdown|vorlauf|u1[5-9]\b|womens? |women's|primeira|premiership|ekstraklasa|national rugby|nll\b|lacrosse|padel|pickleball|goal rush|shl\b", re.I)
+NISCHE = re.compile(r"\bncaa\b|\bslb\b|racing season|national league|muay thai|rajadamnern|college|scottish|saudi|a-league|cyclo|x2o|superprestige|supercars|mlb network|goliath|highlights?\b|whip-?around|redzone.*cam|pre-?show|countdown|vorlauf|u1[5-9]\b|womens? |women's|primeira|premiership|ekstraklasa|national rugby|nll\b|all goals|analyse|lacrosse|padel|pickleball|goal rush|shl\b", re.I)
 KURZ = {"PL": "Premier League", "EFL": "Championship", "BL": "Bundesliga", "2. BL": "2. Bundesliga", "F1": "Formel 1", "F2": "Formel 2", "F3": "Formel 3", "WSL": "Women's Super League"}
 MUELL = re.compile(r"kein programm|sendepause|winter sports on eurosport|programmübersicht|test(event|bild)", re.I)
 
@@ -104,11 +104,18 @@ def sportart(*texte: str) -> str:
     return "sonst"
 
 
+def heimzuerst(t: str) -> str:
+    """„Gast @ Heim“ und „Heim v Gast“ werden zu „Heim - Gast“"""
+    if m := re.match(r"^((?:[^:@]{3,40}: )?)(.+?) @ ([^,(]+?)(\s*[,(].*)?$", t):
+        return f"{m[1]}{m[3]} - {m[2]}{m[4] or ''}"
+    return re.sub(r"\s+(?:v|vs\.?)\s+", " - ", t)
+
+
 def eintrag(start: datetime, ende: datetime | None, sport: str, w: str, t: str, sender: str, anb: str) -> dict:
     s = start.astimezone(BERLIN)
     e = ende.astimezone(BERLIN) if ende and ende - start >= timedelta(minutes=20) else None
     return {"ts": int(start.timestamp()), "k": s.strftime("%Y-%m-%d"), "z": s.strftime("%H:%M"), "e": e.strftime("%H:%M") if e else "",
-            "s": sport, "w": w[:80], "t": t[:140], "c": [[sender, anb]]}
+            "s": sport, "w": w[:60], "t": heimzuerst(t)[:140], "c": [[sender, anb]]}
 
 
 # ---- Senderprogramm
@@ -214,7 +221,7 @@ def dazn(heute: datetime) -> list[dict]:
                 continue
             w = sauber(re.sub(r"\s*(20)?\d\d/(20)?\d\d(\s*v\d)?|\s*20\d\d(\s*v\d)?$", "", w))
             t = sauber(re.sub(r"\s*\((ESPN|FOX|ABC|CBS|NBC|SEC|ACC)[^)]*\)", "", t))
-            out.append(eintrag(datetime.fromisoformat(u["data-start"]), None, sportart(w, art, t), re.sub(r"^winter sports$", "Wintersport", w, flags=re.I), t or w, "DAZN", "dazn"))
+            out.append(eintrag(datetime.fromisoformat(u["data-start"]), None, sportart(f"{w} {t}", art), re.sub(r"^winter sports$", "Wintersport", re.sub(r"^NCAA.*", "NCAA", w), flags=re.I), t or w, "DAZN", "dazn"))
         time.sleep(1)
     if not out:
         raise ValueError("DAZN: nichts gefunden")
